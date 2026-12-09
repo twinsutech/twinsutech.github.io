@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SiRE – Terms of Service</title>
+<meta name="description" content="Terms of Service for SiRE (Solo Investor Real Estate), the rental property management app by TWINSU Tech.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f5f7fa;
+    --card: #ffffff;
+    --text: #1f2733;
+    --muted: #5d6878;
+    --line: #e2e8f0;
+    --green: #1f4e8c;
+    --green-soft: #eaf1fa;
+    --green-mid: #3a7bd5;
+    --warn-bg: #fff7ec;
+    --warn-line: #f3d9b4;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 40px 16px 64px; }
+  header.top {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 32px 28px 26px;
+    text-align: center;
+  }
+  .brand {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-weight: 700; color: var(--green); font-size: 18px; letter-spacing: .2px;
+  }
+  .brand .dot {
+    width: 30px; height: 30px; border-radius: 9px; background: var(--green-soft);
+    display: inline-flex; align-items: center; justify-content: center;
+  }
+  h1 { margin: 10px 0 6px; font-size: 32px; line-height: 1.3; font-weight: 700; }
+  .meta { color: var(--muted); font-size: 14px; }
+  .bar { width: 64px; height: 4px; background: var(--green-mid); border-radius: 4px; margin: 16px auto 0; }
+  .lang {
+    display: flex; justify-content: center; gap: 8px; margin: 22px 0 0;
+  }
+  .lang button {
+    font: inherit; font-size: 14px; font-weight: 500;
+    padding: 8px 18px; border-radius: 999px; cursor: pointer;
+    border: 1px solid var(--line); background: var(--card); color: var(--muted);
+  }
+  .lang button[aria-pressed="true"] {
+    background: var(--green); border-color: var(--green); color: #fff;
+  }
+  main.doc {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 34px 36px 40px;
+    margin-top: 18px;
+  }
+  .intro { color: var(--muted); margin: 0 0 8px; }
+  nav.toc {
+    background: var(--green-soft); border-radius: 14px; padding: 16px 22px; margin: 20px 0 8px;
+  }
+  nav.toc strong { display: block; font-size: 14px; color: var(--green); margin-bottom: 4px; }
+  nav.toc ol { margin: 0; padding-left: 20px; columns: 2; column-gap: 28px; font-size: 14px; }
+  nav.toc a { color: var(--text); text-decoration: none; }
+  nav.toc a:hover { color: var(--green); text-decoration: underline; }
+  h2 {
+    font-size: 19px; font-weight: 700; margin: 34px 0 10px; padding-top: 18px;
+    border-top: 1px solid var(--line); scroll-margin-top: 16px;
+  }
+  h2 .no { color: var(--green); margin-right: 6px; }
+  p { margin: 8px 0; }
+  ul { margin: 8px 0; padding-left: 22px; }
+  li { margin: 4px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 15px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { background: var(--green-soft); color: var(--green); font-weight: 700; }
+  .notice {
+    background: var(--warn-bg); border: 1px solid var(--warn-line); border-radius: 12px;
+    padding: 14px 18px; margin: 12px 0;
+  }
+  a { color: var(--green); }
+  .contact {
+    display: inline-block; margin-top: 6px; padding: 10px 20px; border-radius: 10px;
+    background: var(--green); color: #fff; text-decoration: none; font-weight: 500;
+  }
+  footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 22px; }
+  [hidden] { display: none !important; }
+  @media (max-width: 640px) {
+    .wrap { padding-top: 20px; }
+    header.top { padding: 26px 18px 22px; }
+    h1 { font-size: 26px; }
+    main.doc { padding: 24px 18px 30px; }
+    nav.toc ol { columns: 1; }
+    table, thead, tbody, tr, th, td { font-size: 14px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <div class="brand"><span class="dot" aria-hidden="true">🏢</span>SiRE</div>
+    <h1 data-en="Terms of Service" data-ko="서비스 이용약관">Terms of Service</h1>
+    <div class="meta" data-en="TWINSU Tech · Effective December 9, 2026" data-ko="TWINSU Tech · 시행일 2026년 12월 9일">TWINSU Tech · Effective December 9, 2026</div>
+    <div class="bar"></div>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" id="btn-en" aria-pressed="true" onclick="setLang('en')">English</button>
+      <button type="button" id="btn-ko" aria-pressed="false" onclick="setLang('ko')">한국어</button>
+    </div>
+  </header>
+
+  <!-- ================= ENGLISH ================= -->
+  <main class="doc" id="doc-en" lang="en">
+    <p class="intro">These Terms of Service ("Terms") govern your use of SiRE (Solo Investor Real Estate), the rental property management and income analysis app (the "App"), provided by TWINSU Tech ("we", "us"). By installing or using the App, you agree to these Terms. If you do not agree, please do not use the App.</p>
+
+    <nav class="toc" aria-label="Contents">
+      <strong>Contents</strong>
+      <ol>
+        <li><a href="#en-1">The Service</a></li>
+        <li><a href="#en-2">Financial, Tax and Legal Disclaimer</a></li>
+        <li><a href="#en-3">Eligibility</a></li>
+        <li><a href="#en-4">In-App Purchases</a></li>
+        <li><a href="#en-5">Refunds</a></li>
+        <li><a href="#en-6">Your Data and Privacy</a></li>
+        <li><a href="#en-7">Tenant Information and Messages</a></li>
+        <li><a href="#en-8">Acceptable Use</a></li>
+        <li><a href="#en-9">Intellectual Property</a></li>
+        <li><a href="#en-10">Accuracy and Availability</a></li>
+        <li><a href="#en-11">Limitation of Liability</a></li>
+        <li><a href="#en-12">Changes to These Terms</a></li>
+        <li><a href="#en-13">Governing Law</a></li>
+        <li><a href="#en-14">Contact</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="en-1"><span class="no">1.</span>The Service</h2>
+    <p>SiRE is a tool for individual landlords and self-managing rental business owners. It helps you:</p>
+    <ul>
+      <li>see monthly income, expenses, net profit, vacancy rate and unpaid rent on a dashboard;</li>
+      <li>receive reminders for rent due dates and lease expirations, and call or send SMS reminders to tenants;</li>
+      <li>register buildings and units, and record lease details such as tenant contacts, lease terms, deposits, monthly rent, maintenance fees and payment dates (monthly rent, <i>jeonse</i> and semi-<i>jeonse</i>);</li>
+      <li>store photos of units and receipts, and keep an income and expense ledger with statistics;</li>
+      <li>view financial risk scores and annual reports, and export transaction records as an Excel file.</li>
+    </ul>
+    <p>No account or sign-up is required to use the App, and most features work offline.</p>
+
+    <h2 id="en-2"><span class="no">2.</span>Financial, Tax and Legal Disclaimer</h2>
+    <div class="notice">
+      <p><strong>SiRE is a record-keeping tool. It does not provide tax, accounting, legal or investment advice.</strong> Dashboards, statistics, financial risk scores, annual reports and exported Excel files are for reference only and are based solely on the information you enter. They are not official tax documents and cannot replace advice from a qualified professional.</p>
+      <p>You are responsible for checking the accuracy of your records and for your own tax filings (such as comprehensive income tax returns), rental business registration and lease contracts. For tax or legal decisions, please consult a certified tax accountant, lawyer or other qualified professional.</p>
+    </div>
+
+    <h2 id="en-3"><span class="no">3.</span>Eligibility</h2>
+    <p>You must be able to form a binding agreement under the laws of your country to use the App. If you are under the age of majority in your country, you may use the App only with the involvement and consent of a parent or legal guardian.</p>
+
+    <h2 id="en-4"><span class="no">4.</span>In-App Purchases</h2>
+    <p>You can download and use the App for free. Additional premium features are available through a one-time in-app purchase ("Premium Service").</p>
+    <table>
+      <thead><tr><th>Item</th><th>Details</th></tr></thead>
+      <tbody>
+        <tr><td>Premium Service</td><td>₩19,000 (price in Korea). A one-time purchase that gives you access to premium features. The features included are shown in the App before you buy.</td></tr>
+      </tbody>
+    </table>
+    <ul>
+      <li><strong>Payments.</strong> All purchases are processed by Google Play under Google's payment terms. Prices are shown in Google Play in your local currency and may include applicable taxes.</li>
+      <li><strong>Your Google account.</strong> Premium Service is linked to the Google account you used to buy it, not to a SiRE account. If you reinstall the App or change devices, you can restore it with the same Google account. Restoring the purchase does not restore your data; use backup and restore for that.</li>
+      <li><strong>Changes.</strong> We may change the premium features or the price in the future. We will announce such changes in the App or on Google Play in advance. Changes do not affect purchases you have already made.</li>
+    </ul>
+
+    <h2 id="en-5"><span class="no">5.</span>Refunds</h2>
+    <p>Full refunds for in-app purchases are available within 7 days of the purchase date:</p>
+    <ul>
+      <li><strong>Within 48 hours:</strong> Request a refund directly through Google Play (Google Play app &gt; Profile &gt; Payments &amp; subscriptions &gt; Budget &amp; history &gt; select the purchase &gt; Refund).</li>
+      <li><strong>48 hours to 7 days:</strong> Email us your Google account and the Google Play Order ID (GPA.XXXX-...). We will verify the purchase and process the refund.</li>
+      <li><strong>After 7 days:</strong> Purchases are non-refundable. Since the App's basic features are free, we recommend trying them fully before purchasing.</li>
+    </ul>
+    <p>This section does not limit any rights you have under the consumer protection laws of your country.</p>
+
+    <h2 id="en-6"><span class="no">6.</span>Your Data and Privacy</h2>
+    <ul>
+      <li><strong>Stored only on your device.</strong> All information you enter, including buildings, units, lease and tenant details, ledger entries, photos and receipts, is stored only on your own device. It is not sent to or stored on our servers or any external cloud server, and we cannot see, access or recover it.</li>
+      <li><strong>Offline use.</strong> You can view and edit your data without an internet connection.</li>
+      <li><strong>Backup and restore.</strong> You can create a backup file and restore it, for example when changing devices. Backup files and exported Excel files are saved or shared wherever you choose, and you are responsible for keeping them safe.</li>
+      <li><strong>App lock.</strong> You can set a PIN to lock the App. Keep your PIN safe. Because we do not hold your data, we cannot reset your PIN or unlock your data for you.</li>
+      <li><strong>Data loss.</strong> Uninstalling the App, resetting or losing your device, or a device failure may permanently erase your data. Please back up regularly.</li>
+      <li><strong>Permissions.</strong> The App asks for device permissions (such as camera, photos, phone or SMS) only to provide the related features, and you can manage them in your device settings.</li>
+    </ul>
+
+    <h2 id="en-7"><span class="no">7.</span>Tenant Information and Messages</h2>
+    <p>The App lets you store personal information of tenants (such as names and phone numbers) and contact them by phone or SMS. You decide what information to store and what messages to send, and you are responsible for:</p>
+    <ul>
+      <li>collecting, using and keeping tenant personal information lawfully, in line with applicable personal information protection laws, and only for managing the lease;</li>
+      <li>the content of calls and messages you send, including rent reminders, and making sure they are lawful and not harassing, threatening or excessive;</li>
+      <li>any call or SMS charges from your mobile carrier. Calls and messages are sent through your device's own phone and messaging functions, not through our servers.</li>
+    </ul>
+
+    <h2 id="en-8"><span class="no">8.</span>Acceptable Use</h2>
+    <p>You agree not to:</p>
+    <ul>
+      <li>use the App to break any law or infringe the rights of others, including the privacy of tenants;</li>
+      <li>store or send illegal, harmful or offensive content;</li>
+      <li>reverse engineer, decompile, modify or tamper with the App or bypass payment for Premium Service, except where the law allows;</li>
+      <li>resell, redistribute or provide the App as a service to others without our permission.</li>
+    </ul>
+
+    <h2 id="en-9"><span class="no">9.</span>Intellectual Property</h2>
+    <p>The App, including its design, text, graphics, logos and software, belongs to TWINSU Tech or its licensors and is protected by law. You may use the App to manage your own rental properties and business. You keep all rights to the data and photos you enter.</p>
+
+    <h2 id="en-10"><span class="no">10.</span>Accuracy and Availability</h2>
+    <ul>
+      <li>Calculations, statistics, scores, reminders and reports depend on the information you enter, and may be incorrect if that information is incomplete or wrong. Please check important figures yourself.</li>
+      <li>Reminders depend on your device's settings (such as notification permissions and battery saving) and may not always be delivered on time.</li>
+      <li>We may improve, change or discontinue features. If we stop providing the App entirely, we will give reasonable notice in the App or on Google Play so you can back up or export your data.</li>
+    </ul>
+
+    <h2 id="en-11"><span class="no">11.</span>Limitation of Liability</h2>
+    <p>To the extent permitted by law, the App is provided "as is". TWINSU Tech is not liable for any tax, financial, legal or business outcome, decision or loss resulting from reliance on the App's records, calculations or reports; for disputes between you and your tenants; or for loss of data stored on your device or in backup files. Our total liability for any claim related to the App is limited to the amount you paid us in the 12 months before the claim. Nothing in these Terms excludes liability that cannot be excluded under applicable law.</p>
+
+    <h2 id="en-12"><span class="no">12.</span>Changes to These Terms</h2>
+    <p>We may update these Terms. When we do, we will post the new version on this page with a new effective date, and notify you in the App or on Google Play for important changes. If you continue to use the App after the changes take effect, you agree to the updated Terms.</p>
+
+    <h2 id="en-13"><span class="no">13.</span>Governing Law</h2>
+    <p>These Terms are governed by the laws of the Republic of Korea. This does not take away any mandatory consumer protection rights you have under the laws of the country where you live.</p>
+
+    <h2 id="en-14"><span class="no">14.</span>Contact</h2>
+    <p>TWINSU Tech<br>
+    Address: 212-1204, 8 Samseong-ro 111-gil, Gangnam-gu, Seoul 06095, Republic of Korea<br>
+    Business Registration No.: 113-24-76078<br>
+    Mail-order Business Registration No.: 2026-Seoul Gangnam-00096<br>
+    Email: <a href="mailto:yskim10007@gmail.com">yskim10007@gmail.com</a></p>
+    <a class="contact" href="mailto:yskim10007@gmail.com?subject=SiRE%20Support">Contact SiRE Support</a>
+  </main>
+
+  <!-- ================= KOREAN ================= -->
+  <main class="doc" id="doc-ko" lang="ko" hidden>
+    <p class="intro">본 서비스 이용약관(이하 "약관")은 TWINSU Tech(트윈수텍, 이하 "회사")가 제공하는 임대관리 및 수익분석 앱 SiRE(Solo Investor Real Estate, 이하 "앱")의 이용 조건을 정합니다. 앱을 설치하거나 이용하면 본 약관에 동의한 것으로 봅니다. 동의하지 않으시면 앱을 이용하지 말아 주세요.</p>
+
+    <nav class="toc" aria-label="목차">
+      <strong>목차</strong>
+      <ol>
+        <li><a href="#ko-1">서비스 내용</a></li>
+        <li><a href="#ko-2">세무·재무·법률 면책</a></li>
+        <li><a href="#ko-3">이용 자격</a></li>
+        <li><a href="#ko-4">인앱 구매</a></li>
+        <li><a href="#ko-5">환불</a></li>
+        <li><a href="#ko-6">데이터와 개인정보</a></li>
+        <li><a href="#ko-7">세입자 정보와 연락</a></li>
+        <li><a href="#ko-8">이용 시 금지 행위</a></li>
+        <li><a href="#ko-9">지식재산권</a></li>
+        <li><a href="#ko-10">정확성과 서비스 제공</a></li>
+        <li><a href="#ko-11">책임의 제한</a></li>
+        <li><a href="#ko-12">약관의 변경</a></li>
+        <li><a href="#ko-13">준거법</a></li>
+        <li><a href="#ko-14">문의</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="ko-1"><span class="no">제1조</span>서비스 내용</h2>
+    <p>SiRE는 1인 임대인과 자가 관리 임대사업자를 위한 임대 관리 도구로, 다음 기능을 제공합니다.</p>
+    <ul>
+      <li>월별 수입·지출·순이익, 공실률, 임대료 미납 현황을 보여주는 대시보드</li>
+      <li>임대료 납부일·계약 만료일 알림, 세입자에게 전화 연결 및 독촉 문자(SMS) 발송</li>
+      <li>건물·호실 등록, 세입자 연락처·계약 기간·보증금·월세·관리비·납부일 등 임대차 정보 기록(월세·전세·반전세 지원)</li>
+      <li>호실 사진과 영수증 보관, 수입·지출 장부와 통계 분석</li>
+      <li>재무 위험 진단 점수, 연간 성과 보고서, 거래 내역 엑셀 파일 추출</li>
+    </ul>
+    <p>앱은 회원가입이나 계정 없이 이용할 수 있으며, 대부분의 기능은 인터넷 연결 없이도 이용할 수 있습니다.</p>
+
+    <h2 id="ko-2"><span class="no">제2조</span>세무·재무·법률 면책</h2>
+    <div class="notice">
+      <p><strong>SiRE는 기록 관리 도구이며 세무·회계·법률·투자 자문을 제공하지 않습니다.</strong> 대시보드, 통계, 재무 위험 진단 점수, 연간 보고서, 추출한 엑셀 파일은 사용자가 입력한 정보만을 바탕으로 한 참고 자료입니다. 공식 세무 서류가 아니며 자격을 갖춘 전문가의 조언을 대신할 수 없습니다.</p>
+      <p>기록의 정확성 확인과 종합소득세 신고 등 세무 신고, 임대사업자 등록, 임대차 계약에 대한 책임은 사용자에게 있습니다. 세무나 법률 관련 결정은 세무사, 변호사 등 전문가와 상담해 주세요.</p>
+    </div>
+
+    <h2 id="ko-3"><span class="no">제3조</span>이용 자격</h2>
+    <p>앱을 이용하려면 거주 국가의 법률에 따라 유효한 계약을 맺을 수 있어야 합니다. 거주 국가 기준으로 미성년자인 경우, 부모 또는 법정대리인의 동의와 참여 아래에서만 앱을 이용할 수 있습니다.</p>
+
+    <h2 id="ko-4"><span class="no">제4조</span>인앱 구매</h2>
+    <p>앱은 무료로 다운로드해 이용할 수 있으며, 추가 프리미엄 기능은 1회성 인앱 구매("프리미엄 서비스")로 이용할 수 있습니다.</p>
+    <table>
+      <thead><tr><th>항목</th><th>내용</th></tr></thead>
+      <tbody>
+        <tr><td>프리미엄 서비스</td><td>₩19,000(국내 가격). 한 번 구매하면 프리미엄 기능을 이용할 수 있으며, 포함된 기능은 구매 전 앱에서 확인할 수 있습니다.</td></tr>
+      </tbody>
+    </table>
+    <ul>
+      <li><strong>결제:</strong> 모든 결제는 Google Play를 통해 Google의 결제 약관에 따라 처리됩니다. 가격은 Google Play에 현지 통화로 표시되며 관련 세금이 포함될 수 있습니다.</li>
+      <li><strong>Google 계정:</strong> 프리미엄 서비스는 SiRE 계정이 아니라 구매에 사용한 Google 계정에 연결됩니다. 앱을 다시 설치하거나 기기를 바꾸면 같은 Google 계정으로 복원할 수 있습니다. 구매 복원으로 데이터가 복원되지는 않으므로, 데이터는 백업 및 복원 기능을 이용해 주세요.</li>
+      <li><strong>변경:</strong> 회사는 앞으로 프리미엄 기능의 구성이나 가격을 변경할 수 있으며, 변경 전에 앱이나 Google Play를 통해 미리 알립니다. 변경 사항은 이미 구매한 상품에는 적용되지 않습니다.</li>
+    </ul>
+
+    <h2 id="ko-5"><span class="no">제5조</span>환불</h2>
+    <p>인앱 구매는 구매일로부터 7일 이내에 전액 환불받을 수 있습니다.</p>
+    <ul>
+      <li><strong>48시간 이내:</strong> Google Play에서 직접 환불을 요청합니다. (Google Play 앱 &gt; 프로필 &gt; 결제 및 정기 결제 &gt; 예산 및 기록 &gt; 구매 항목 선택 &gt; 환불)</li>
+      <li><strong>48시간 ~ 7일:</strong> Google 계정과 Google Play 주문번호(GPA.XXXX-...)를 이메일로 보내주시면 확인 후 환불해 드립니다.</li>
+      <li><strong>7일 이후:</strong> 환불되지 않습니다. 앱의 기본 기능은 무료이므로, 구매 전에 충분히 이용해 보시기를 권합니다.</li>
+    </ul>
+    <p>본 조항은 거주 국가의 소비자 보호 법률에 따른 사용자의 권리를 제한하지 않습니다.</p>
+
+    <h2 id="ko-6"><span class="no">제6조</span>데이터와 개인정보</h2>
+    <ul>
+      <li><strong>기기 내부 저장:</strong> 건물·호실, 임대차 및 세입자 정보, 장부, 사진, 영수증 등 사용자가 입력한 모든 정보는 사용자 본인의 기기에만 저장됩니다. 회사 서버나 외부 클라우드 서버로 전송·저장되지 않으며, 회사는 이 정보를 열람하거나 접근하거나 복구할 수 없습니다.</li>
+      <li><strong>오프라인 사용:</strong> 인터넷 연결이 없어도 데이터를 조회하고 수정할 수 있습니다.</li>
+      <li><strong>백업 및 복원:</strong> 기기 변경 등을 위해 백업 파일을 만들고 복원할 수 있습니다. 백업 파일과 엑셀 파일은 사용자가 선택한 위치에 저장·공유되며, 이를 안전하게 보관할 책임은 사용자에게 있습니다.</li>
+      <li><strong>앱 잠금:</strong> 비밀번호(PIN)로 앱 실행을 잠글 수 있습니다. 회사는 사용자의 데이터를 보유하지 않으므로 PIN을 초기화하거나 잠긴 데이터를 대신 열어 드릴 수 없습니다. PIN을 안전하게 관리해 주세요.</li>
+      <li><strong>데이터 손실:</strong> 앱 삭제, 기기 초기화·분실·고장 시 데이터가 영구적으로 지워질 수 있습니다. 정기적으로 백업해 주세요.</li>
+      <li><strong>권한:</strong> 앱은 관련 기능을 제공하기 위해서만 카메라, 사진, 전화, 문자 등 기기 권한을 요청하며, 사용자는 기기 설정에서 권한을 관리할 수 있습니다.</li>
+    </ul>
+
+    <h2 id="ko-7"><span class="no">제7조</span>세입자 정보와 연락</h2>
+    <p>앱에는 세입자의 이름, 전화번호 등 개인정보를 저장하고 전화나 문자(SMS)로 연락하는 기능이 있습니다. 어떤 정보를 저장하고 어떤 메시지를 보낼지는 사용자가 결정하며, 다음 사항에 대한 책임은 사용자에게 있습니다.</p>
+    <ul>
+      <li>세입자 개인정보를 개인정보 보호법 등 관련 법률에 따라 적법하게 수집·이용·보관하고, 임대차 관리 목적으로만 사용하는 것</li>
+      <li>임대료 독촉 문자 등 전화와 메시지의 내용이 적법하며, 괴롭힘·협박이나 과도한 연락이 되지 않도록 하는 것</li>
+      <li>이동통신사의 통화·문자 요금. 전화와 문자는 회사 서버가 아닌 사용자 기기의 전화·메시지 기능을 통해 발신됩니다.</li>
+    </ul>
+
+    <h2 id="ko-8"><span class="no">제8조</span>이용 시 금지 행위</h2>
+    <p>사용자는 다음 행위를 해서는 안 됩니다.</p>
+    <ul>
+      <li>앱을 이용해 법률을 위반하거나 세입자의 사생활 등 타인의 권리를 침해하는 행위</li>
+      <li>불법적이거나 유해하거나 불쾌감을 주는 콘텐츠를 저장하거나 발송하는 행위</li>
+      <li>법률이 허용하는 경우를 제외하고 앱을 역설계·디컴파일·변조하거나 프리미엄 서비스 결제를 우회하는 행위</li>
+      <li>회사의 허락 없이 앱을 재판매·재배포하거나 타인에게 서비스로 제공하는 행위</li>
+    </ul>
+
+    <h2 id="ko-9"><span class="no">제9조</span>지식재산권</h2>
+    <p>앱의 디자인, 문구, 그래픽, 로고, 소프트웨어를 포함한 모든 권리는 TWINSU Tech 또는 그 라이선스 제공자에게 있으며 법률로 보호됩니다. 사용자는 본인의 임대 부동산과 임대 사업을 관리하기 위해 앱을 이용할 수 있습니다. 사용자가 입력한 데이터와 사진의 권리는 사용자에게 있습니다.</p>
+
+    <h2 id="ko-10"><span class="no">제10조</span>정확성과 서비스 제공</h2>
+    <ul>
+      <li>계산, 통계, 점수, 알림, 보고서는 사용자가 입력한 정보를 바탕으로 하므로, 정보가 불완전하거나 틀리면 결과도 부정확할 수 있습니다. 중요한 수치는 직접 확인해 주세요.</li>
+      <li>알림은 알림 권한, 배터리 절약 모드 등 기기 설정에 따라 제때 전달되지 않을 수 있습니다.</li>
+      <li>회사는 기능을 개선·변경하거나 중단할 수 있습니다. 앱 제공을 완전히 종료하는 경우, 사용자가 데이터를 백업하거나 추출할 수 있도록 앱이나 Google Play를 통해 합리적인 기간 전에 알립니다.</li>
+    </ul>
+
+    <h2 id="ko-11"><span class="no">제11조</span>책임의 제한</h2>
+    <p>법률이 허용하는 범위에서 앱은 "있는 그대로" 제공됩니다. 회사는 앱의 기록, 계산, 보고서를 신뢰하여 발생한 세무·재무·법률·사업상 결과, 결정 또는 손해, 사용자와 세입자 사이의 분쟁, 그리고 사용자 기기나 백업 파일에 저장된 데이터의 손실에 대해 책임지지 않습니다. 앱과 관련한 회사의 총 책임은 청구일 이전 12개월 동안 사용자가 회사에 지불한 금액으로 제한됩니다. 단, 관련 법률상 배제할 수 없는 책임은 본 약관으로 배제되지 않습니다.</p>
+
+    <h2 id="ko-12"><span class="no">제12조</span>약관의 변경</h2>
+    <p>회사는 본 약관을 변경할 수 있습니다. 변경 시 새 시행일과 함께 이 페이지에 게시하며, 중요한 변경은 앱이나 Google Play를 통해 알립니다. 변경된 약관의 시행 이후에도 앱을 계속 이용하면 변경된 약관에 동의한 것으로 봅니다.</p>
+
+    <h2 id="ko-13"><span class="no">제13조</span>준거법</h2>
+    <p>본 약관은 대한민국 법률에 따릅니다. 다만 사용자가 거주하는 국가의 법률에 따른 강행적인 소비자 보호 권리는 그대로 유지됩니다.</p>
+
+    <h2 id="ko-14"><span class="no">제14조</span>문의</h2>
+    <p>트윈수텍(TWINSU Tech)<br>
+    주소: (06095) 서울특별시 강남구 삼성로111길 8, 212동 1204호(삼성동, 삼성동힐스테이트)<br>
+    사업자등록번호: 113-24-76078<br>
+    통신판매업 신고번호: 제2026-서울강남-00096호<br>
+    이메일: <a href="mailto:yskim10007@gmail.com">yskim10007@gmail.com</a></p>
+    <a class="contact" href="mailto:yskim10007@gmail.com?subject=SiRE%20%EB%AC%B8%EC%9D%98">SiRE 문의하기</a>
+  </main>
+
+  <footer>© 2026 TWINSU Tech. All rights reserved.</footer>
+</div>
+
+<script>
+  function setLang(l) {
+    var isKo = l === 'ko';
+    document.getElementById('doc-en').hidden = isKo;
+    document.getElementById('doc-ko').hidden = !isKo;
+    document.getElementById('btn-en').setAttribute('aria-pressed', String(!isKo));
+    document.getElementById('btn-ko').setAttribute('aria-pressed', String(isKo));
+    document.documentElement.lang = l;
+    document.title = isKo ? 'SiRE – 서비스 이용약관' : 'SiRE – Terms of Service';
+    document.querySelectorAll('[data-en]').forEach(function (el) {
+      el.textContent = el.getAttribute(isKo ? 'data-ko' : 'data-en');
+    });
+  }
+  (function () {
+    var h = (location.hash || '').toLowerCase();
+    if (h === '#ko' || h.indexOf('#ko-') === 0) setLang('ko');
+  })();
+</script>
+</body>
+</html>
