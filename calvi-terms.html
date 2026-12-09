@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calvi – Terms of Service</title>
+<meta name="description" content="Terms of Service for Calvi, the AI diet analysis app by TWINSU Tech.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f6f8f7;
+    --card: #ffffff;
+    --text: #222b27;
+    --muted: #5f6b66;
+    --line: #e3ebe6;
+    --green: #2e7d32;
+    --green-soft: #eaf5ec;
+    --green-mid: #4caf50;
+    --warn-bg: #fff7ec;
+    --warn-line: #f3d9b4;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 40px 16px 64px; }
+  header.top {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 32px 28px 26px;
+    text-align: center;
+  }
+  .brand {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-weight: 700; color: var(--green); font-size: 18px; letter-spacing: .2px;
+  }
+  .brand .dot {
+    width: 30px; height: 30px; border-radius: 9px; background: var(--green-soft);
+    display: inline-flex; align-items: center; justify-content: center;
+  }
+  h1 { margin: 10px 0 6px; font-size: 32px; line-height: 1.3; font-weight: 700; }
+  .meta { color: var(--muted); font-size: 14px; }
+  .bar { width: 64px; height: 4px; background: var(--green-mid); border-radius: 4px; margin: 16px auto 0; }
+  .lang {
+    display: flex; justify-content: center; gap: 8px; margin: 22px 0 0;
+  }
+  .lang button {
+    font: inherit; font-size: 14px; font-weight: 500;
+    padding: 8px 18px; border-radius: 999px; cursor: pointer;
+    border: 1px solid var(--line); background: var(--card); color: var(--muted);
+  }
+  .lang button[aria-pressed="true"] {
+    background: var(--green); border-color: var(--green); color: #fff;
+  }
+  main.doc {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 34px 36px 40px;
+    margin-top: 18px;
+  }
+  .intro { color: var(--muted); margin: 0 0 8px; }
+  nav.toc {
+    background: var(--green-soft); border-radius: 14px; padding: 16px 22px; margin: 20px 0 8px;
+  }
+  nav.toc strong { display: block; font-size: 14px; color: var(--green); margin-bottom: 4px; }
+  nav.toc ol { margin: 0; padding-left: 20px; columns: 2; column-gap: 28px; font-size: 14px; }
+  nav.toc a { color: var(--text); text-decoration: none; }
+  nav.toc a:hover { color: var(--green); text-decoration: underline; }
+  h2 {
+    font-size: 19px; font-weight: 700; margin: 34px 0 10px; padding-top: 18px;
+    border-top: 1px solid var(--line); scroll-margin-top: 16px;
+  }
+  h2 .no { color: var(--green); margin-right: 6px; }
+  p { margin: 8px 0; }
+  ul { margin: 8px 0; padding-left: 22px; }
+  li { margin: 4px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 15px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { background: var(--green-soft); color: var(--green); font-weight: 700; }
+  .notice {
+    background: var(--warn-bg); border: 1px solid var(--warn-line); border-radius: 12px;
+    padding: 14px 18px; margin: 12px 0;
+  }
+  a { color: var(--green); }
+  .contact {
+    display: inline-block; margin-top: 6px; padding: 10px 20px; border-radius: 10px;
+    background: var(--green); color: #fff; text-decoration: none; font-weight: 500;
+  }
+  footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 22px; }
+  [hidden] { display: none !important; }
+  @media (max-width: 640px) {
+    .wrap { padding-top: 20px; }
+    header.top { padding: 26px 18px 22px; }
+    h1 { font-size: 26px; }
+    main.doc { padding: 24px 18px 30px; }
+    nav.toc ol { columns: 1; }
+    table, thead, tbody, tr, th, td { font-size: 14px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <div class="brand"><span class="dot" aria-hidden="true">🍃</span>Calvi</div>
+    <h1 data-en="Terms of Service" data-ko="서비스 이용약관">Terms of Service</h1>
+    <div class="meta" data-en="TWINSU Tech · Effective December 9, 2026" data-ko="TWINSU Tech · 시행일 2026년 12월 9일">TWINSU Tech · Effective December 9, 2026</div>
+    <div class="bar"></div>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" id="btn-en" aria-pressed="true" onclick="setLang('en')">English</button>
+      <button type="button" id="btn-ko" aria-pressed="false" onclick="setLang('ko')">한국어</button>
+    </div>
+  </header>
+
+  <!-- ================= ENGLISH ================= -->
+  <main class="doc" id="doc-en" lang="en">
+    <p class="intro">These Terms of Service ("Terms") govern your use of Calvi, the AI diet analysis app (the "App"), provided by TWINSU Tech ("we", "us"). By installing or using the App, you agree to these Terms. If you do not agree, please do not use the App.</p>
+
+    <nav class="toc" aria-label="Contents">
+      <strong>Contents</strong>
+      <ol>
+        <li><a href="#en-1">The Service</a></li>
+        <li><a href="#en-2">Medical Disclaimer</a></li>
+        <li><a href="#en-3">Eligibility</a></li>
+        <li><a href="#en-4">Credits and Purchases</a></li>
+        <li><a href="#en-5">Refunds</a></li>
+        <li><a href="#en-6">Your Data and Privacy</a></li>
+        <li><a href="#en-7">Acceptable Use</a></li>
+        <li><a href="#en-8">Intellectual Property</a></li>
+        <li><a href="#en-9">Accuracy and Availability</a></li>
+        <li><a href="#en-10">Limitation of Liability</a></li>
+        <li><a href="#en-11">Changes to These Terms</a></li>
+        <li><a href="#en-12">Governing Law</a></li>
+        <li><a href="#en-13">Contact</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="en-1"><span class="no">1.</span>The Service</h2>
+    <p>Calvi analyzes photos of your meals with artificial intelligence (AI). It estimates the foods and ingredients in a photo, their calories and nutrients, and flags foods that may need caution based on the health conditions you choose in the App. Calvi also provides diet statistics, AI comprehensive reports, suggested alternatives and meal plans.</p>
+    <p>No account or sign-up is required to use the App.</p>
+
+    <h2 id="en-2"><span class="no">2.</span>Medical Disclaimer</h2>
+    <div class="notice">
+      <p><strong>Calvi is not a medical device and does not provide medical advice.</strong> All analyses, warnings, reports and meal suggestions are for general information only, to help you manage your daily diet. They cannot replace professional medical advice, diagnosis or treatment.</p>
+      <p>Always consult a physician or qualified healthcare professional before changing your diet because of a disease or health condition, and never ignore or delay professional advice because of something you saw in the App. In a medical emergency, contact your local emergency services immediately.</p>
+    </div>
+
+    <h2 id="en-3"><span class="no">3.</span>Eligibility</h2>
+    <p>You must be able to form a binding agreement under the laws of your country to use the App. If you are under the age of majority in your country, you may use the App only with the involvement and consent of a parent or legal guardian.</p>
+
+    <h2 id="en-4"><span class="no">4.</span>Credits and Purchases</h2>
+    <p>AI features in Calvi use credits.</p>
+    <table>
+      <thead><tr><th>Item</th><th>Details</th></tr></thead>
+      <tbody>
+        <tr><td>Free credits</td><td>50 credits are provided when you first start using the App.</td></tr>
+        <tr><td>Credit use</td><td>Meal photo analysis: 5 credits per analysis. AI comprehensive report: 10 credits per report.</td></tr>
+        <tr><td>Monthly subscription</td><td>500 credits per subscription month. Credits from a subscription expire at the end of that subscription month and do not carry over. The subscription renews automatically until you cancel it.</td></tr>
+        <tr><td>Credit top-up</td><td>50 credits per purchase. Top-up credits do not expire.</td></tr>
+      </tbody>
+    </table>
+    <ul>
+      <li><strong>Payments.</strong> All purchases are processed by Google Play under Google's payment terms. Prices are shown in Google Play in your local currency and may include applicable taxes.</li>
+      <li><strong>Cancelling a subscription.</strong> You can cancel at any time in the Google Play Store app (Profile &gt; Payments &amp; subscriptions &gt; Subscriptions). After cancellation, you keep access until the end of the current billing period.</li>
+      <li><strong>Failed analyses.</strong> If an analysis fails because of an error, credits are not deducted.</li>
+      <li><strong>Nature of credits.</strong> Credits have no cash value, cannot be transferred or exchanged, and can only be used within the App.</li>
+      <li><strong>Changes.</strong> We may change credit amounts, credit costs of features or prices in the future. We will announce such changes in the App or on Google Play in advance. Changes do not affect purchases you have already made.</li>
+      <li><strong>Data stored on your device.</strong> Because there is no account, your credit balance and records are kept on your device. Uninstalling the App or resetting your device may erase them. A purchased subscription can be restored with "Restore Purchase History" in the App using the same Google account.</li>
+    </ul>
+
+    <h2 id="en-5"><span class="no">5.</span>Refunds</h2>
+    <p>Full refunds for in-app purchases are available within 7 days of the purchase date:</p>
+    <ul>
+      <li><strong>Within 48 hours:</strong> Request a refund directly through Google Play (Google Play app &gt; Profile &gt; Payments &amp; subscriptions &gt; Budget &amp; history &gt; select the purchase &gt; Refund).</li>
+      <li><strong>48 hours to 7 days:</strong> Email us your Google account and the Google Play Order ID (GPA.XXXX-...). We will verify the purchase and process the refund.</li>
+      <li><strong>After 7 days:</strong> Purchases are non-refundable. Since Calvi provides free credits, we recommend trying the service fully before purchasing.</li>
+    </ul>
+    <p>This section does not limit any rights you have under the consumer protection laws of your country.</p>
+
+    <h2 id="en-6"><span class="no">6.</span>Your Data and Privacy</h2>
+    <ul>
+      <li>Your profile, selected health conditions, meal history and reports are stored on your own device, not in a user account.</li>
+      <li>To perform an analysis or create a report, the meal photo and the information needed for it (such as your selected health conditions) are sent through our server to Google's AI service (Gemini API), and are used to provide the result.</li>
+      <li>You can export or restore a backup, or delete all history, at any time in the App settings.</li>
+    </ul>
+    <p>For full details, please read our <a href="https://twinsutech.github.io/twinsutech-privacy-policy.html">Privacy Policy</a>.</p>
+
+    <h2 id="en-7"><span class="no">7.</span>Acceptable Use</h2>
+    <p>You agree not to:</p>
+    <ul>
+      <li>upload illegal, harmful or offensive content, or photos of other people without their consent;</li>
+      <li>reverse engineer, decompile, modify or tamper with the App, its credits or its servers, except where the law allows;</li>
+      <li>use automated means to access the service or overload our servers;</li>
+      <li>use the App to break any law or infringe the rights of others.</li>
+    </ul>
+    <p>We may restrict access to the service if these rules are violated.</p>
+
+    <h2 id="en-8"><span class="no">8.</span>Intellectual Property</h2>
+    <p>The App, including its design, text, graphics, logos and software, belongs to TWINSU Tech or its licensors and is protected by law. You may use the App for your personal, non-commercial purposes. You keep all rights to the photos you take.</p>
+
+    <h2 id="en-9"><span class="no">9.</span>Accuracy and Availability</h2>
+    <ul>
+      <li>AI results are estimates. Food recognition, portion sizes, calories, nutrients and risk ratings may be inaccurate. You can tap the labels on a photo to correct the food name or amount.</li>
+      <li>We aim to keep the service available, but it may be interrupted for maintenance, updates or reasons beyond our control, such as outages of third-party services.</li>
+      <li>We may improve, change or discontinue features. If we stop providing the service entirely, we will give reasonable notice in the App or on Google Play.</li>
+    </ul>
+
+    <h2 id="en-10"><span class="no">10.</span>Limitation of Liability</h2>
+    <p>To the extent permitted by law, the App is provided "as is". TWINSU Tech is not liable for any health outcome, decision or loss resulting from reliance on the App's analyses or suggestions, or for loss of data stored on your device. Our total liability for any claim related to the App is limited to the amount you paid us in the 12 months before the claim. Nothing in these Terms excludes liability that cannot be excluded under applicable law.</p>
+
+    <h2 id="en-11"><span class="no">11.</span>Changes to These Terms</h2>
+    <p>We may update these Terms. When we do, we will post the new version on this page with a new effective date, and notify you in the App or on Google Play for important changes. If you continue to use the App after the changes take effect, you agree to the updated Terms.</p>
+
+    <h2 id="en-12"><span class="no">12.</span>Governing Law</h2>
+    <p>These Terms are governed by the laws of the Republic of Korea. This does not take away any mandatory consumer protection rights you have under the laws of the country where you live.</p>
+
+    <h2 id="en-13"><span class="no">13.</span>Contact</h2>
+    <p>TWINSU Tech<br>Email: <a href="mailto:yskim10007@gmail.com">yskim10007@gmail.com</a></p>
+    <a class="contact" href="mailto:yskim10007@gmail.com?subject=Calvi%20Support">Contact Calvi Support</a>
+  </main>
+
+  <!-- ================= KOREAN ================= -->
+  <main class="doc" id="doc-ko" lang="ko" hidden>
+    <p class="intro">본 서비스 이용약관(이하 "약관")은 TWINSU Tech(이하 "회사")가 제공하는 AI 식단 분석 앱 Calvi(이하 "앱")의 이용 조건을 정합니다. 앱을 설치하거나 이용하면 본 약관에 동의한 것으로 봅니다. 동의하지 않으시면 앱을 이용하지 말아 주세요.</p>
+
+    <nav class="toc" aria-label="목차">
+      <strong>목차</strong>
+      <ol>
+        <li><a href="#ko-1">서비스 내용</a></li>
+        <li><a href="#ko-2">의료 면책</a></li>
+        <li><a href="#ko-3">이용 자격</a></li>
+        <li><a href="#ko-4">크레딧과 결제</a></li>
+        <li><a href="#ko-5">환불</a></li>
+        <li><a href="#ko-6">데이터와 개인정보</a></li>
+        <li><a href="#ko-7">이용 시 금지 행위</a></li>
+        <li><a href="#ko-8">지식재산권</a></li>
+        <li><a href="#ko-9">정확성과 서비스 제공</a></li>
+        <li><a href="#ko-10">책임의 제한</a></li>
+        <li><a href="#ko-11">약관의 변경</a></li>
+        <li><a href="#ko-12">준거법</a></li>
+        <li><a href="#ko-13">문의</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="ko-1"><span class="no">제1조</span>서비스 내용</h2>
+    <p>Calvi는 인공지능(AI)으로 식사 사진을 분석합니다. 사진 속 음식과 재료, 칼로리와 영양소를 추정하고, 사용자가 앱에서 선택한 질환을 바탕으로 주의가 필요한 음식을 알려줍니다. 또한 식단 통계, AI 종합 평가 리포트, 대체 음식과 맞춤 식단을 제공합니다.</p>
+    <p>앱은 회원가입이나 계정 없이 이용할 수 있습니다.</p>
+
+    <h2 id="ko-2"><span class="no">제2조</span>의료 면책</h2>
+    <div class="notice">
+      <p><strong>Calvi는 의료기기가 아니며 의학적 조언을 제공하지 않습니다.</strong> 모든 분석, 경고, 리포트, 식단 제안은 일상적인 식단 관리를 돕기 위한 일반 정보이며, 전문적인 의학적 조언·진단·치료를 대신할 수 없습니다.</p>
+      <p>질환이나 건강 상태 때문에 식단을 바꾸기 전에는 반드시 의사 또는 자격을 갖춘 의료 전문가와 상담하시고, 앱의 내용 때문에 전문가의 조언을 무시하거나 미루지 마세요. 응급 상황에서는 즉시 119 등 응급 서비스에 연락하세요.</p>
+    </div>
+
+    <h2 id="ko-3"><span class="no">제3조</span>이용 자격</h2>
+    <p>앱을 이용하려면 거주 국가의 법률에 따라 유효한 계약을 맺을 수 있어야 합니다. 거주 국가 기준으로 미성년자인 경우, 부모 또는 법정대리인의 동의와 참여 아래에서만 앱을 이용할 수 있습니다.</p>
+
+    <h2 id="ko-4"><span class="no">제4조</span>크레딧과 결제</h2>
+    <p>Calvi의 AI 기능은 크레딧을 사용합니다.</p>
+    <table>
+      <thead><tr><th>항목</th><th>내용</th></tr></thead>
+      <tbody>
+        <tr><td>무료 크레딧</td><td>앱을 처음 시작할 때 50크레딧을 제공합니다.</td></tr>
+        <tr><td>크레딧 사용</td><td>식단 사진 분석 1회 5크레딧, AI 종합 평가 리포트 1회 10크레딧</td></tr>
+        <tr><td>월 구독</td><td>구독 1개월마다 500크레딧을 제공합니다. 구독으로 받은 크레딧은 해당 구독 월이 끝나면 소멸되며 이월되지 않습니다. 구독은 해지할 때까지 자동으로 갱신됩니다.</td></tr>
+        <tr><td>크레딧 충전</td><td>1회 구매 시 50크레딧을 제공하며, 충전 크레딧은 소멸되지 않습니다.</td></tr>
+      </tbody>
+    </table>
+    <ul>
+      <li><strong>결제:</strong> 모든 결제는 Google Play를 통해 Google의 결제 약관에 따라 처리됩니다. 가격은 Google Play에 현지 통화로 표시되며 관련 세금이 포함될 수 있습니다.</li>
+      <li><strong>구독 해지:</strong> Google Play 스토어 앱(프로필 &gt; 결제 및 정기 결제 &gt; 정기 결제)에서 언제든 해지할 수 있습니다. 해지 후에도 현재 결제 기간이 끝날 때까지는 이용할 수 있습니다.</li>
+      <li><strong>분석 실패:</strong> 오류로 분석이 실패하면 크레딧은 차감되지 않습니다.</li>
+      <li><strong>크레딧의 성격:</strong> 크레딧은 현금 가치가 없고, 양도하거나 교환할 수 없으며, 앱 안에서만 사용할 수 있습니다.</li>
+      <li><strong>변경:</strong> 회사는 앞으로 크레딧 수량, 기능별 차감 크레딧, 가격을 변경할 수 있으며, 변경 전에 앱이나 Google Play를 통해 미리 알립니다. 변경 사항은 이미 구매한 상품에는 적용되지 않습니다.</li>
+      <li><strong>기기 저장 데이터:</strong> 계정이 없기 때문에 크레딧 잔액과 기록은 사용자 기기에 저장됩니다. 앱을 삭제하거나 기기를 초기화하면 지워질 수 있습니다. 구매한 구독은 같은 Google 계정으로 앱의 "구매 내역 복원"을 이용해 복원할 수 있습니다.</li>
+    </ul>
+
+    <h2 id="ko-5"><span class="no">제5조</span>환불</h2>
+    <p>인앱 구매는 구매일로부터 7일 이내에 전액 환불받을 수 있습니다.</p>
+    <ul>
+      <li><strong>48시간 이내:</strong> Google Play에서 직접 환불을 요청합니다. (Google Play 앱 &gt; 프로필 &gt; 결제 및 정기 결제 &gt; 예산 및 기록 &gt; 구매 항목 선택 &gt; 환불)</li>
+      <li><strong>48시간 ~ 7일:</strong> Google 계정과 Google Play 주문번호(GPA.XXXX-...)를 이메일로 보내주시면 확인 후 환불해 드립니다.</li>
+      <li><strong>7일 이후:</strong> 환불되지 않습니다. Calvi는 무료 크레딧을 제공하므로, 구매 전에 서비스를 충분히 이용해 보시기를 권합니다.</li>
+    </ul>
+    <p>본 조항은 거주 국가의 소비자 보호 법률에 따른 사용자의 권리를 제한하지 않습니다.</p>
+
+    <h2 id="ko-6"><span class="no">제6조</span>데이터와 개인정보</h2>
+    <ul>
+      <li>프로필, 선택한 질환, 식단 기록과 리포트는 사용자 계정이 아닌 사용자 본인의 기기에 저장됩니다.</li>
+      <li>분석이나 리포트를 위해 식사 사진과 이에 필요한 정보(선택한 질환 등)가 회사 서버를 거쳐 Google의 AI 서비스(Gemini API)로 전송되며, 결과를 제공하는 데 사용됩니다.</li>
+      <li>앱 설정에서 언제든 백업 내보내기·복원, 전체 기록 초기화를 할 수 있습니다.</li>
+    </ul>
+    <p>자세한 내용은 <a href="https://twinsutech.github.io/twinsutech-privacy-policy.html">개인정보처리방침</a>을 확인해 주세요.</p>
+
+    <h2 id="ko-7"><span class="no">제7조</span>이용 시 금지 행위</h2>
+    <p>사용자는 다음 행위를 해서는 안 됩니다.</p>
+    <ul>
+      <li>불법적이거나 유해하거나 불쾌감을 주는 콘텐츠, 또는 동의 없이 다른 사람이 찍힌 사진을 올리는 행위</li>
+      <li>법률이 허용하는 경우를 제외하고 앱, 크레딧, 서버를 역설계·디컴파일·변조하는 행위</li>
+      <li>자동화된 수단으로 서비스에 접근하거나 서버에 과부하를 주는 행위</li>
+      <li>앱을 이용해 법률을 위반하거나 타인의 권리를 침해하는 행위</li>
+    </ul>
+    <p>회사는 위 규칙을 위반한 경우 서비스 이용을 제한할 수 있습니다.</p>
+
+    <h2 id="ko-8"><span class="no">제8조</span>지식재산권</h2>
+    <p>앱의 디자인, 문구, 그래픽, 로고, 소프트웨어를 포함한 모든 권리는 TWINSU Tech 또는 그 라이선스 제공자에게 있으며 법률로 보호됩니다. 사용자는 개인적·비상업적 목적으로 앱을 이용할 수 있습니다. 사용자가 찍은 사진의 권리는 사용자에게 있습니다.</p>
+
+    <h2 id="ko-9"><span class="no">제9조</span>정확성과 서비스 제공</h2>
+    <ul>
+      <li>AI 결과는 추정치입니다. 음식 인식, 섭취량, 칼로리, 영양소, 위험도 판정은 부정확할 수 있으며, 사진 위 라벨을 눌러 음식 이름과 양을 수정할 수 있습니다.</li>
+      <li>회사는 서비스를 안정적으로 제공하기 위해 노력하지만, 점검·업데이트 또는 외부 서비스 장애처럼 회사가 통제할 수 없는 사유로 서비스가 중단될 수 있습니다.</li>
+      <li>회사는 기능을 개선·변경하거나 중단할 수 있습니다. 서비스 전체를 종료하는 경우 앱이나 Google Play를 통해 합리적인 기간 전에 알립니다.</li>
+    </ul>
+
+    <h2 id="ko-10"><span class="no">제10조</span>책임의 제한</h2>
+    <p>법률이 허용하는 범위에서 앱은 "있는 그대로" 제공됩니다. 회사는 앱의 분석이나 제안을 신뢰하여 발생한 건강상 결과, 결정 또는 손해, 그리고 사용자 기기에 저장된 데이터의 손실에 대해 책임지지 않습니다. 앱과 관련한 회사의 총 책임은 청구일 이전 12개월 동안 사용자가 회사에 지불한 금액으로 제한됩니다. 단, 관련 법률상 배제할 수 없는 책임은 본 약관으로 배제되지 않습니다.</p>
+
+    <h2 id="ko-11"><span class="no">제11조</span>약관의 변경</h2>
+    <p>회사는 본 약관을 변경할 수 있습니다. 변경 시 새 시행일과 함께 이 페이지에 게시하며, 중요한 변경은 앱이나 Google Play를 통해 알립니다. 변경된 약관의 시행 이후에도 앱을 계속 이용하면 변경된 약관에 동의한 것으로 봅니다.</p>
+
+    <h2 id="ko-12"><span class="no">제12조</span>준거법</h2>
+    <p>본 약관은 대한민국 법률에 따릅니다. 다만 사용자가 거주하는 국가의 법률에 따른 강행적인 소비자 보호 권리는 그대로 유지됩니다.</p>
+
+    <h2 id="ko-13"><span class="no">제13조</span>문의</h2>
+    <p>TWINSU Tech<br>이메일: <a href="mailto:yskim10007@gmail.com">yskim10007@gmail.com</a></p>
+    <a class="contact" href="mailto:yskim10007@gmail.com?subject=Calvi%20%EB%AC%B8%EC%9D%98">Calvi 문의하기</a>
+  </main>
+
+  <footer>© 2026 TWINSU Tech. All rights reserved.</footer>
+</div>
+
+<script>
+  function setLang(l) {
+    var isKo = l === 'ko';
+    document.getElementById('doc-en').hidden = isKo;
+    document.getElementById('doc-ko').hidden = !isKo;
+    document.getElementById('btn-en').setAttribute('aria-pressed', String(!isKo));
+    document.getElementById('btn-ko').setAttribute('aria-pressed', String(isKo));
+    document.documentElement.lang = l;
+    document.title = isKo ? 'Calvi – 서비스 이용약관' : 'Calvi – Terms of Service';
+    document.querySelectorAll('[data-en]').forEach(function (el) {
+      el.textContent = el.getAttribute(isKo ? 'data-ko' : 'data-en');
+    });
+  }
+  (function () {
+    var h = (location.hash || '').toLowerCase();
+    if (h === '#ko' || h.indexOf('#ko-') === 0) setLang('ko');
+  })();
+</script>
+</body>
+</html>
