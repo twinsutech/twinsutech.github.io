@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NoteMan – Terms of Service</title>
+<meta name="description" content="Terms of Service for NoteMan, the note-taking app by TWINSU Tech.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f6f8f7;
+    --card: #ffffff;
+    --text: #222b27;
+    --muted: #5f6b66;
+    --line: #e3ebe6;
+    --green: #2e7d32;
+    --green-soft: #eaf5ec;
+    --green-mid: #4caf50;
+    --warn-bg: #fff7ec;
+    --warn-line: #f3d9b4;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 40px 16px 64px; }
+  header.top {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 32px 28px 26px;
+    text-align: center;
+  }
+  .brand {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-weight: 700; color: var(--green); font-size: 18px; letter-spacing: .2px;
+  }
+  .brand .dot {
+    width: 30px; height: 30px; border-radius: 9px; background: var(--green-soft);
+    display: inline-flex; align-items: center; justify-content: center;
+  }
+  h1 { margin: 10px 0 6px; font-size: 32px; line-height: 1.3; font-weight: 700; }
+  .meta { color: var(--muted); font-size: 14px; }
+  .bar { width: 64px; height: 4px; background: var(--green-mid); border-radius: 4px; margin: 16px auto 0; }
+  .lang {
+    display: flex; justify-content: center; gap: 8px; margin: 22px 0 0;
+  }
+  .lang button {
+    font: inherit; font-size: 14px; font-weight: 500;
+    padding: 8px 18px; border-radius: 999px; cursor: pointer;
+    border: 1px solid var(--line); background: var(--card); color: var(--muted);
+  }
+  .lang button[aria-pressed="true"] {
+    background: var(--green); border-color: var(--green); color: #fff;
+  }
+  main.doc {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 34px 36px 40px;
+    margin-top: 18px;
+  }
+  .intro { color: var(--muted); margin: 0 0 8px; }
+  nav.toc {
+    background: var(--green-soft); border-radius: 14px; padding: 16px 22px; margin: 20px 0 8px;
+  }
+  nav.toc strong { display: block; font-size: 14px; color: var(--green); margin-bottom: 4px; }
+  nav.toc ol { margin: 0; padding-left: 20px; columns: 2; column-gap: 28px; font-size: 14px; }
+  nav.toc a { color: var(--text); text-decoration: none; }
+  nav.toc a:hover { color: var(--green); text-decoration: underline; }
+  h2 {
+    font-size: 19px; font-weight: 700; margin: 34px 0 10px; padding-top: 18px;
+    border-top: 1px solid var(--line); scroll-margin-top: 16px;
+  }
+  h2 .no { color: var(--green); margin-right: 6px; }
+  p { margin: 8px 0; }
+  ul { margin: 8px 0; padding-left: 22px; }
+  li { margin: 4px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 15px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { background: var(--green-soft); color: var(--green); font-weight: 700; }
+  .notice {
+    background: var(--warn-bg); border: 1px solid var(--warn-line); border-radius: 12px;
+    padding: 14px 18px; margin: 12px 0;
+  }
+  a { color: var(--green); }
+  .contact {
+    display: inline-block; margin-top: 6px; padding: 10px 20px; border-radius: 10px;
+    background: var(--green); color: #fff; text-decoration: none; font-weight: 500;
+  }
+  footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 22px; }
+  [hidden] { display: none !important; }
+  @media (max-width: 640px) {
+    .wrap { padding-top: 20px; }
+    header.top { padding: 26px 18px 22px; }
+    h1 { font-size: 26px; }
+    main.doc { padding: 24px 18px 30px; }
+    nav.toc ol { columns: 1; }
+    table, thead, tbody, tr, th, td { font-size: 14px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <div class="brand"><span class="dot" aria-hidden="true">📝</span>NoteMan</div>
+    <h1 data-en="Terms of Service" data-ko="서비스 이용약관">Terms of Service</h1>
+    <div class="meta" data-en="TWINSU Tech · Effective December 10, 2026" data-ko="TWINSU Tech · 시행일 2026년 12월 10일">TWINSU Tech · Effective December 10, 2026</div>
+    <div class="bar"></div>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" id="btn-en" aria-pressed="true" onclick="setLang('en')">English</button>
+      <button type="button" id="btn-ko" aria-pressed="false" onclick="setLang('ko')">한국어</button>
+    </div>
+  </header>
+
+  <!-- ================= ENGLISH ================= -->
+  <main class="doc" id="doc-en" lang="en">
+    <p class="intro">These Terms of Service ("Terms") govern your use of NoteMan, the note-taking app (the "App"), provided by TWINSU Tech ("we", "us"). By installing or using the App, you agree to these Terms. If you do not agree, please do not use the App.</p>
+
+    <nav class="toc" aria-label="Contents">
+      <strong>Contents</strong>
+      <ol>
+        <li><a href="#en-1">The Service</a></li>
+        <li><a href="#en-2">Eligibility</a></li>
+        <li><a href="#en-3">Free Service and Advertising</a></li>
+        <li><a href="#en-4">Your Content</a></li>
+        <li><a href="#en-5">Your Data and Privacy</a></li>
+        <li><a href="#en-6">Acceptable Use</a></li>
+        <li><a href="#en-7">Intellectual Property</a></li>
+        <li><a href="#en-8">Availability and Changes to the App</a></li>
+        <li><a href="#en-9">Limitation of Liability</a></li>
+        <li><a href="#en-10">Changes to These Terms</a></li>
+        <li><a href="#en-11">Governing Law</a></li>
+        <li><a href="#en-12">Contact</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="en-1"><span class="no">1.</span>The Service</h2>
+    <p>NoteMan lets you quickly capture, write and organize notes, including text and images, on your device.</p>
+    <p>No account or sign-up is required to use the App.</p>
+
+    <h2 id="en-2"><span class="no">2.</span>Eligibility</h2>
+    <p>You must be able to form a binding agreement under the laws of your country to use the App. If you are under the age of majority in your country, you may use the App only with the involvement and consent of a parent or legal guardian.</p>
+
+    <h2 id="en-3"><span class="no">3.</span>Free Service and Advertising</h2>
+    <ul>
+      <li>The App is provided free of charge. There are no in-app purchases or subscriptions.</li>
+      <li>If the App displays advertisements, they are provided by third-party advertising networks. Your interactions with those ads, and with any website or product they lead to, are governed by the terms and privacy policies of those third parties, and we are not responsible for them.</li>
+      <li>If we introduce paid features in the future, we will clearly show the price and conditions in the App and on Google Play before you buy, and all payments will be processed by Google Play.</li>
+    </ul>
+
+    <h2 id="en-4"><span class="no">4.</span>Your Content</h2>
+    <ul>
+      <li>You keep all rights to the notes, text and images you create or save in the App ("Your Content").</li>
+      <li>You are responsible for Your Content, and for making sure you have the right to save and share it.</li>
+      <li>Your Content is stored on your device. Uninstalling the App, clearing its data or resetting your device may permanently erase it. We recommend backing up important notes regularly.</li>
+    </ul>
+
+    <h2 id="en-5"><span class="no">5.</span>Your Data and Privacy</h2>
+    <ul>
+      <li>We do not collect or read the contents of your notes.</li>
+      <li>To keep the App working and improve it, limited technical information, such as device or app identifiers, app usage events and crash reports, may be collected through third-party services (for example, Google Firebase). If the App shows ads, advertising identifiers may be used by the ad network.</li>
+      <li>You can reset or limit your advertising ID at any time in your device settings.</li>
+    </ul>
+    <p>For full details, please read our <a href="https://twinsutech.github.io/twinsutech-privacy-policy.html">Privacy Policy</a>.</p>
+
+    <h2 id="en-6"><span class="no">6.</span>Acceptable Use</h2>
+    <p>You agree not to:</p>
+    <ul>
+      <li>use the App to store or share illegal content, or content that infringes the rights of others;</li>
+      <li>reverse engineer, decompile, modify or tamper with the App, except where the law allows;</li>
+      <li>interfere with the App's operation, its advertising or any related services;</li>
+      <li>use the App to break any law.</li>
+    </ul>
+
+    <h2 id="en-7"><span class="no">7.</span>Intellectual Property</h2>
+    <p>The App, including its design, text, graphics, logos and software, belongs to TWINSU Tech or its licensors and is protected by law. You may use the App for your personal purposes. These Terms do not give you any right to use our name, logos or trademarks.</p>
+
+    <h2 id="en-8"><span class="no">8.</span>Availability and Changes to the App</h2>
+    <ul>
+      <li>We aim to keep the App working well, but it may contain errors or be interrupted for updates or reasons beyond our control.</li>
+      <li>We may improve, change or remove features. If we stop providing the App entirely, we will give reasonable notice in the App or on Google Play so you can save your notes.</li>
+    </ul>
+
+    <h2 id="en-9"><span class="no">9.</span>Limitation of Liability</h2>
+    <p>To the extent permitted by law, the App is provided free of charge and "as is", without warranties of any kind. TWINSU Tech is not liable for any loss of notes or other data stored on your device, or for any indirect or consequential damages arising from your use of the App. Nothing in these Terms excludes liability that cannot be excluded under applicable law, including liability for our intentional misconduct or gross negligence.</p>
+
+    <h2 id="en-10"><span class="no">10.</span>Changes to These Terms</h2>
+    <p>We may update these Terms. When we do, we will post the new version on this page with a new effective date, and notify you in the App or on Google Play for important changes. If you continue to use the App after the changes take effect, you agree to the updated Terms.</p>
+
+    <h2 id="en-11"><span class="no">11.</span>Governing Law</h2>
+    <p>These Terms are governed by the laws of the Republic of Korea. This does not take away any mandatory consumer protection rights you have under the laws of the country where you live.</p>
+
+    <h2 id="en-12"><span class="no">12.</span>Contact</h2>
+    <p>TWINSU Tech<br>Email: <a href="mailto:yskim10007@gmail.com">yskim10007@gmail.com</a></p>
+    <a class="contact" href="mailto:yskim10007@gmail.com?subject=NoteMan%20Support">Contact NoteMan Support</a>
+  </main>
+
+  <!-- ================= KOREAN ================= -->
+  <main class="doc" id="doc-ko" lang="ko" hidden>
+    <p class="intro">본 서비스 이용약관(이하 "약관")은 TWINSU Tech(이하 "회사")가 제공하는 노트 앱 NoteMan(이하 "앱")의 이용 조건을 정합니다. 앱을 설치하거나 이용하면 본 약관에 동의한 것으로 봅니다. 동의하지 않으시면 앱을 이용하지 말아 주세요.</p>
+
+    <nav class="toc" aria-label="목차">
+      <strong>목차</strong>
+      <ol>
+        <li><a href="#ko-1">서비스 내용</a></li>
+        <li><a href="#ko-2">이용 자격</a></li>
+        <li><a href="#ko-3">무료 서비스와 광고</a></li>
+        <li><a href="#ko-4">사용자 콘텐츠</a></li>
+        <li><a href="#ko-5">데이터와 개인정보</a></li>
+        <li><a href="#ko-6">이용 시 금지 행위</a></li>
+        <li><a href="#ko-7">지식재산권</a></li>
+        <li><a href="#ko-8">서비스 제공과 변경</a></li>
+        <li><a href="#ko-9">책임의 제한</a></li>
+        <li><a href="#ko-10">약관의 변경</a></li>
+        <li><a href="#ko-11">준거법</a></li>
+        <li><a href="#ko-12">문의</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="ko-1"><span class="no">제1조</span>서비스 내용</h2>
+    <p>NoteMan은 텍스트와 이미지를 포함한 노트를 기기에서 빠르게 캡처하고, 작성하고, 정리할 수 있는 앱입니다.</p>
+    <p>앱은 회원가입이나 계정 없이 이용할 수 있습니다.</p>
+
+    <h2 id="ko-2"><span class="no">제2조</span>이용 자격</h2>
+    <p>앱을 이용하려면 거주 국가의 법률에 따라 유효한 계약을 맺을 수 있어야 합니다. 거주 국가 기준으로 미성년자인 경우, 부모 또는 법정대리인의 동의와 참여 아래에서만 앱을 이용할 수 있습니다.</p>
+
+    <h2 id="ko-3"><span class="no">제3조</span>무료 서비스와 광고</h2>
+    <ul>
+      <li>앱은 무료로 제공되며, 인앱 구매나 구독이 없습니다.</li>
+      <li>앱에 광고가 표시되는 경우, 그 광고는 제3자 광고 네트워크가 제공합니다. 광고 및 광고가 연결하는 웹사이트나 상품 이용에는 해당 제3자의 약관과 개인정보처리방침이 적용되며, 회사는 이에 대해 책임지지 않습니다.</li>
+      <li>향후 유료 기능을 도입하는 경우, 구매 전에 가격과 조건을 앱과 Google Play에 명확히 표시하며 모든 결제는 Google Play를 통해 처리됩니다.</li>
+    </ul>
+
+    <h2 id="ko-4"><span class="no">제4조</span>사용자 콘텐츠</h2>
+    <ul>
+      <li>사용자가 앱에서 작성하거나 저장한 노트, 텍스트, 이미지(이하 "사용자 콘텐츠")의 모든 권리는 사용자에게 있습니다.</li>
+      <li>사용자는 사용자 콘텐츠에 대한 책임을 지며, 이를 저장하고 공유할 권리가 있는지 확인해야 합니다.</li>
+      <li>사용자 콘텐츠는 사용자 기기에 저장됩니다. 앱을 삭제하거나 앱 데이터를 지우거나 기기를 초기화하면 영구적으로 지워질 수 있으므로, 중요한 노트는 정기적으로 백업하시기를 권합니다.</li>
+    </ul>
+
+    <h2 id="ko-5"><span class="no">제5조</span>데이터와 개인정보</h2>
+    <ul>
+      <li>회사는 사용자의 노트 내용을 수집하거나 열람하지 않습니다.</li>
+      <li>앱의 정상 작동과 개선을 위해 기기 또는 앱 식별자, 앱 사용 이벤트, 오류(크래시) 보고 등 제한된 기술 정보가 제3자 서비스(예: Google Firebase)를 통해 수집될 수 있습니다. 앱에 광고가 표시되는 경우, 광고 네트워크가 광고 ID를 사용할 수 있습니다.</li>
+      <li>광고 ID는 기기 설정에서 언제든 재설정하거나 사용을 제한할 수 있습니다.</li>
+    </ul>
+    <p>자세한 내용은 <a href="https://twinsutech.github.io/twinsutech-privacy-policy.html">개인정보처리방침</a>을 확인해 주세요.</p>
+
+    <h2 id="ko-6"><span class="no">제6조</span>이용 시 금지 행위</h2>
+    <p>사용자는 다음 행위를 해서는 안 됩니다.</p>
+    <ul>
+      <li>앱을 이용해 불법 콘텐츠나 타인의 권리를 침해하는 콘텐츠를 저장하거나 공유하는 행위</li>
+      <li>법률이 허용하는 경우를 제외하고 앱을 역설계·디컴파일·변조하는 행위</li>
+      <li>앱의 작동, 광고 또는 관련 서비스를 방해하는 행위</li>
+      <li>앱을 이용해 법률을 위반하는 행위</li>
+    </ul>
+
+    <h2 id="ko-7"><span class="no">제7조</span>지식재산권</h2>
+    <p>앱의 디자인, 문구, 그래픽, 로고, 소프트웨어를 포함한 모든 권리는 TWINSU Tech 또는 그 라이선스 제공자에게 있으며 법률로 보호됩니다. 사용자는 개인적 목적으로 앱을 이용할 수 있으며, 본 약관은 회사의 이름, 로고, 상표를 사용할 권리를 부여하지 않습니다.</p>
+
+    <h2 id="ko-8"><span class="no">제8조</span>서비스 제공과 변경</h2>
+    <ul>
+      <li>회사는 앱이 원활하게 작동하도록 노력하지만, 앱에 오류가 있거나 업데이트 또는 회사가 통제할 수 없는 사유로 서비스가 중단될 수 있습니다.</li>
+      <li>회사는 기능을 개선·변경하거나 삭제할 수 있습니다. 앱 제공을 완전히 종료하는 경우, 사용자가 노트를 보관할 수 있도록 앱이나 Google Play를 통해 합리적인 기간 전에 알립니다.</li>
+    </ul>
+
+    <h2 id="ko-9"><span class="no">제9조</span>책임의 제한</h2>
+    <p>법률이 허용하는 범위에서 앱은 무료로 "있는 그대로" 제공되며, 어떠한 보증도 하지 않습니다. 회사는 사용자 기기에 저장된 노트나 기타 데이터의 손실, 그리고 앱 이용으로 발생한 간접적·결과적 손해에 대해 책임지지 않습니다. 단, 회사의 고의 또는 중과실로 인한 책임 등 관련 법률상 배제할 수 없는 책임은 본 약관으로 배제되지 않습니다.</p>
+
+    <h2 id="ko-10"><span class="no">제10조</span>약관의 변경</h2>
+    <p>회사는 본 약관을 변경할 수 있습니다. 변경 시 새 시행일과 함께 이 페이지에 게시하며, 중요한 변경은 앱이나 Google Play를 통해 알립니다. 변경된 약관의 시행 이후에도 앱을 계속 이용하면 변경된 약관에 동의한 것으로 봅니다.</p>
+
+    <h2 id="ko-11"><span class="no">제11조</span>준거법</h2>
+    <p>본 약관은 대한민국 법률에 따릅니다. 다만 사용자가 거주하는 국가의 법률에 따른 강행적인 소비자 보호 권리는 그대로 유지됩니다.</p>
+
+    <h2 id="ko-12"><span class="no">제12조</span>문의</h2>
+    <p>TWINSU Tech<br>이메일: <a href="mailto:yskim10007@gmail.com">yskim10007@gmail.com</a></p>
+    <a class="contact" href="mailto:yskim10007@gmail.com?subject=NoteMan%20%EB%AC%B8%EC%9D%98">NoteMan 문의하기</a>
+  </main>
+
+  <footer>© 2026 TWINSU Tech. All rights reserved.</footer>
+</div>
+
+<script>
+  function setLang(l) {
+    var isKo = l === 'ko';
+    document.getElementById('doc-en').hidden = isKo;
+    document.getElementById('doc-ko').hidden = !isKo;
+    document.getElementById('btn-en').setAttribute('aria-pressed', String(!isKo));
+    document.getElementById('btn-ko').setAttribute('aria-pressed', String(isKo));
+    document.documentElement.lang = l;
+    document.title = isKo ? 'NoteMan – 서비스 이용약관' : 'NoteMan – Terms of Service';
+    document.querySelectorAll('[data-en]').forEach(function (el) {
+      el.textContent = el.getAttribute(isKo ? 'data-ko' : 'data-en');
+    });
+  }
+  (function () {
+    var h = (location.hash || '').toLowerCase();
+    if (h === '#ko' || h.indexOf('#ko-') === 0) setLang('ko');
+  })();
+</script>
+</body>
+</html>
