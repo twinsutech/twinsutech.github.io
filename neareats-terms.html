@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NearEats – Terms of Service</title>
+<meta name="description" content="Terms of Service for NearEats, the nearby restaurant finder app by TWINSU Tech.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f4f8fc;
+    --card: #ffffff;
+    --text: #1f2a33;
+    --muted: #5c6b78;
+    --line: #e1eaf2;
+    --brand: #1b6fb5;
+    --brand-soft: #e8f3fd;
+    --brand-mid: #5aaef0;
+    --warn-bg: #fff7ec;
+    --warn-line: #f3d9b4;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 40px 16px 64px; }
+  header.top {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 32px 28px 26px;
+    text-align: center;
+  }
+  .brand {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-weight: 700; color: var(--brand); font-size: 18px; letter-spacing: .2px;
+  }
+  .brand .dot {
+    width: 30px; height: 30px; border-radius: 9px; background: var(--brand-soft);
+    display: inline-flex; align-items: center; justify-content: center;
+  }
+  h1 { margin: 10px 0 6px; font-size: 32px; line-height: 1.3; font-weight: 700; }
+  .meta { color: var(--muted); font-size: 14px; }
+  .bar { width: 64px; height: 4px; background: var(--brand-mid); border-radius: 4px; margin: 16px auto 0; }
+  .lang {
+    display: flex; justify-content: center; gap: 8px; margin: 22px 0 0;
+  }
+  .lang button {
+    font: inherit; font-size: 14px; font-weight: 500;
+    padding: 8px 18px; border-radius: 999px; cursor: pointer;
+    border: 1px solid var(--line); background: var(--card); color: var(--muted);
+  }
+  .lang button[aria-pressed="true"] {
+    background: var(--brand); border-color: var(--brand); color: #fff;
+  }
+  main.doc {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 34px 36px 40px;
+    margin-top: 18px;
+  }
+  .intro { color: var(--muted); margin: 0 0 8px; }
+  nav.toc {
+    background: var(--brand-soft); border-radius: 14px; padding: 16px 22px; margin: 20px 0 8px;
+  }
+  nav.toc strong { display: block; font-size: 14px; color: var(--brand); margin-bottom: 4px; }
+  nav.toc ol { margin: 0; padding-left: 20px; columns: 2; column-gap: 28px; font-size: 14px; }
+  nav.toc a { color: var(--text); text-decoration: none; }
+  nav.toc a:hover { color: var(--brand); text-decoration: underline; }
+  h2 {
+    font-size: 19px; font-weight: 700; margin: 34px 0 10px; padding-top: 18px;
+    border-top: 1px solid var(--line); scroll-margin-top: 16px;
+  }
+  h2 .no { color: var(--brand); margin-right: 6px; }
+  p { margin: 8px 0; }
+  ul { margin: 8px 0; padding-left: 22px; }
+  li { margin: 4px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 15px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { background: var(--brand-soft); color: var(--brand); font-weight: 700; }
+  td:first-child { white-space: nowrap; font-weight: 500; }
+  .notice {
+    background: var(--warn-bg); border: 1px solid var(--warn-line); border-radius: 12px;
+    padding: 14px 18px; margin: 12px 0;
+  }
+  a { color: var(--brand); }
+  .contact {
+    display: inline-block; margin-top: 6px; padding: 10px 20px; border-radius: 10px;
+    background: var(--brand); color: #fff; text-decoration: none; font-weight: 500;
+  }
+  footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 22px; }
+  [hidden] { display: none !important; }
+  @media (max-width: 640px) {
+    .wrap { padding-top: 20px; }
+    header.top { padding: 26px 18px 22px; }
+    h1 { font-size: 26px; }
+    main.doc { padding: 24px 18px 30px; }
+    nav.toc ol { columns: 1; }
+    table, thead, tbody, tr, th, td { font-size: 14px; }
+    td:first-child { white-space: normal; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <div class="brand"><span class="dot" aria-hidden="true">🍽️</span>NearEats</div>
+    <h1 data-en="Terms of Service" data-ko="서비스 이용약관">Terms of Service</h1>
+    <div class="meta" data-en="TWINSU Tech · Effective December 13, 2026" data-ko="TWINSU Tech · 시행일 2026년 12월 13일">TWINSU Tech · Effective December 13, 2026</div>
+    <div class="bar"></div>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" id="btn-en" aria-pressed="true" onclick="setLang('en')">English</button>
+      <button type="button" id="btn-ko" aria-pressed="false" onclick="setLang('ko')">한국어</button>
+    </div>
+  </header>
+
+  <!-- ================= ENGLISH ================= -->
+  <main class="doc" id="doc-en" lang="en">
+    <p class="intro">These Terms of Service ("Terms") govern your use of NearEats, the location-based restaurant finder app (the "App"), provided by TWINSU Tech ("we", "us"). By installing or using the App, you agree to these Terms. If you do not agree, please do not use the App.</p>
+
+    <nav class="toc" aria-label="Contents">
+      <strong>Contents</strong>
+      <ol>
+        <li><a href="#en-1">The Service</a></li>
+        <li><a href="#en-2">Location Information</a></li>
+        <li><a href="#en-3">Restaurant Information from Third Parties</a></li>
+        <li><a href="#en-4">Eligibility</a></li>
+        <li><a href="#en-5">App Usage Tokens and Ads</a></li>
+        <li><a href="#en-6">Your Data and Privacy</a></li>
+        <li><a href="#en-7">Sharing and External Apps</a></li>
+        <li><a href="#en-8">Acceptable Use</a></li>
+        <li><a href="#en-9">Intellectual Property</a></li>
+        <li><a href="#en-10">Availability and Changes to the Service</a></li>
+        <li><a href="#en-11">Limitation of Liability</a></li>
+        <li><a href="#en-12">Changes to These Terms</a></li>
+        <li><a href="#en-13">Governing Law</a></li>
+        <li><a href="#en-14">Contact</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="en-1"><span class="no">1.</span>The Service</h2>
+    <p>NearEats helps you find restaurants around you and keep track of the ones you like. The App offers:</p>
+    <ul>
+      <li><strong>Near Eats:</strong> finds restaurants within a search radius of your current location, which you can adjust, and shows their address, phone number, distance, rating, reviews and photos on a list and a map.</li>
+      <li><strong>Search Eats:</strong> lists restaurants in a city or area that you enter.</li>
+      <li><strong>My Eats:</strong> lets you save restaurants you like to a personal list on your device and manage them.</li>
+      <li><strong>Sharing and directions:</strong> lets you share a restaurant's information with friends through social media or messaging apps, call the restaurant, or open directions in a navigation app.</li>
+      <li><strong>Settings:</strong> lets you change the app's background color and choose one of 20 interface languages.</li>
+    </ul>
+    <p>No account or sign-up is required to use the App.</p>
+
+    <h2 id="en-2"><span class="no">2.</span>Location Information</h2>
+    <ul>
+      <li>Near Eats needs access to your device's location. The App asks for your permission before using it, and you can allow or deny it, or change it later in your device settings.</li>
+      <li>Your location is used only to search for restaurants near you, show them on the map and calculate distances. To do this, your location is sent to Google Maps Platform as part of the search request.</li>
+      <li>If you deny location access, Near Eats and distance information will not work, but you can still use Search Eats and My Eats.</li>
+    </ul>
+
+    <h2 id="en-3"><span class="no">3.</span>Restaurant Information from Third Parties</h2>
+    <div class="notice">
+      <p><strong>Restaurant information in the App comes from Google Maps Platform (Google Places), not from TWINSU Tech.</strong> This includes names, addresses, phone numbers, ratings, reviews, photos and locations.</p>
+      <p>We do not create, check or guarantee this information. It may be out of date, incomplete or inaccurate, for example about opening hours, menus, prices or whether a restaurant is still open. Reviews and ratings are the opinions of their authors. Please confirm important details directly with the restaurant before you visit.</p>
+    </div>
+    <p>NearEats is not affiliated with, and does not endorse or recommend, any restaurant shown in the App. Any visit, order or payment is between you and the restaurant. Your use of map and place information is also subject to Google's terms, including the <a href="https://maps.google.com/help/terms_maps/" target="_blank" rel="noopener">Google Maps/Google Earth Additional Terms of Service</a> and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
+
+    <h2 id="en-4"><span class="no">4.</span>Eligibility</h2>
+    <p>You must be able to form a binding agreement under the laws of your country to use the App. If you are under the age of majority in your country, you may use the App only with the involvement and consent of a parent or legal guardian.</p>
+
+    <h2 id="en-5"><span class="no">5.</span>App Usage Tokens and Ads</h2>
+    <p>NearEats is free to use. There are no paid features or in-app purchases. The App is supported by advertising and uses app usage tokens.</p>
+    <table>
+      <thead><tr><th>Item</th><th>Details</th></tr></thead>
+      <tbody>
+        <tr><td>Free tokens</td><td>Free app usage tokens are provided when you first install the App.</td></tr>
+        <tr><td>Token use</td><td>1 token is used each time you start the App.</td></tr>
+        <tr><td>Free recharge</td><td>When you run out of tokens, or at any time from Settings, you can watch a rewarded ad to receive 10 tokens.</td></tr>
+        <tr><td>Ads</td><td>The App shows ads, such as banner ads and rewarded ads, provided by Google AdMob.</td></tr>
+      </tbody>
+    </table>
+    <ul>
+      <li><strong>Nature of tokens.</strong> Tokens cannot be bought, have no cash value, cannot be transferred or exchanged, and can only be used within the App.</li>
+      <li><strong>Stored on your device.</strong> Your token balance is kept on your device. Uninstalling the App or resetting your device may erase it.</li>
+      <li><strong>Ads.</strong> Ads are provided by Google AdMob, which may use your device's advertising identifier and similar information to show and measure ads under Google's policies. You can limit ad personalization in your device settings. We are not responsible for the content of ads or for the products and services of advertisers.</li>
+      <li><strong>Changes.</strong> We may change the number of free tokens, how tokens are used or how many tokens a rewarded ad gives. We will announce important changes in the App or on the app store.</li>
+    </ul>
+
+    <h2 id="en-6"><span class="no">6.</span>Your Data and Privacy</h2>
+    <ul>
+      <li>The restaurants you save to My Eats, your language and background color settings, and your token balance are stored on your own device, not in a user account or on our servers.</li>
+      <li>To provide search results, your location (Near Eats) or the area you enter (Search Eats) is sent to Google Maps Platform.</li>
+      <li>Google AdMob may collect device and usage information to show ads, as described in section 5.</li>
+      <li>You can delete restaurants from My Eats at any time. Uninstalling the App deletes the data stored on your device.</li>
+    </ul>
+    <p>For full details, please read our <a href="[PRIVACY_POLICY_URL]">Privacy Policy</a>.</p>
+
+    <h2 id="en-7"><span class="no">7.</span>Sharing and External Apps</h2>
+    <ul>
+      <li>When you share a restaurant, the App passes its information (such as its name, address, rating and a screenshot) to the app or service you choose. That app or service handles it under its own terms and privacy policy.</li>
+      <li>You are responsible for what you share and with whom.</li>
+      <li>Calling a restaurant or opening directions launches your phone app or a third-party navigation app. Those apps, their charges and their accuracy are outside our control.</li>
+    </ul>
+
+    <h2 id="en-8"><span class="no">8.</span>Acceptable Use</h2>
+    <p>You agree not to:</p>
+    <ul>
+      <li>copy, collect or extract restaurant data from the App in bulk, or use it to build another service or database;</li>
+      <li>reverse engineer, decompile, modify or tamper with the App, its ads or its token system, except where the law allows;</li>
+      <li>use automated means to access the App, generate fake ad views, or overload the services it relies on;</li>
+      <li>use the App to break any law or infringe the rights of others, including through what you share.</li>
+    </ul>
+    <p>We may restrict access to the service if these rules are violated.</p>
+
+    <h2 id="en-9"><span class="no">9.</span>Intellectual Property</h2>
+    <p>The App, including its design, text, graphics, logos and software, belongs to TWINSU Tech or its licensors and is protected by law. Restaurant information, maps, photos and reviews belong to Google, their authors or other rights holders. You may use the App for your personal, non-commercial purposes.</p>
+
+    <h2 id="en-10"><span class="no">10.</span>Availability and Changes to the Service</h2>
+    <ul>
+      <li>We aim to keep the App available, but it may be interrupted for maintenance, updates or reasons beyond our control, such as outages or usage limits of Google Maps Platform or other third-party services, or a weak network or GPS signal.</li>
+      <li>We may improve, change or discontinue features. If we stop providing the App entirely, we will give reasonable notice in the App or on the app store.</li>
+    </ul>
+
+    <h2 id="en-11"><span class="no">11.</span>Limitation of Liability</h2>
+    <p>To the extent permitted by law, the App is provided free of charge and "as is". TWINSU Tech is not liable for any loss or inconvenience resulting from reliance on restaurant information in the App, for your dealings with any restaurant, for third-party apps, services or ads, or for loss of data stored on your device. Nothing in these Terms excludes liability for damage caused by our intentional misconduct or gross negligence, or any other liability that cannot be excluded under applicable law.</p>
+
+    <h2 id="en-12"><span class="no">12.</span>Changes to These Terms</h2>
+    <p>We may update these Terms. When we do, we will post the new version on this page with a new effective date, and notify you in the App or on the app store for important changes. If you continue to use the App after the changes take effect, you agree to the updated Terms.</p>
+
+    <h2 id="en-13"><span class="no">13.</span>Governing Law</h2>
+    <p>These Terms are governed by the laws of the Republic of Korea. This does not take away any mandatory consumer protection rights you have under the laws of the country where you live.</p>
+
+    <h2 id="en-14"><span class="no">14.</span>Contact</h2>
+    <p>TWINSU Tech<br>Email: <a href="mailto:[CONTACT_EMAIL]">[CONTACT_EMAIL]</a></p>
+    <a class="contact" href="mailto:[CONTACT_EMAIL]?subject=NearEats%20Support">Contact NearEats Support</a>
+  </main>
+
+  <!-- ================= KOREAN ================= -->
+  <main class="doc" id="doc-ko" lang="ko" hidden>
+    <p class="intro">본 서비스 이용약관(이하 "약관")은 TWINSU Tech(이하 "회사")가 제공하는 위치 기반 맛집 찾기 앱 NearEats(이하 "앱")의 이용 조건을 정합니다. 앱을 설치하거나 이용하면 본 약관에 동의한 것으로 봅니다. 동의하지 않으시면 앱을 이용하지 말아 주세요.</p>
+
+    <nav class="toc" aria-label="목차">
+      <strong>목차</strong>
+      <ol>
+        <li><a href="#ko-1">서비스 내용</a></li>
+        <li><a href="#ko-2">위치정보</a></li>
+        <li><a href="#ko-3">외부 제공 맛집 정보</a></li>
+        <li><a href="#ko-4">이용 자격</a></li>
+        <li><a href="#ko-5">앱사용토큰과 광고</a></li>
+        <li><a href="#ko-6">데이터와 개인정보</a></li>
+        <li><a href="#ko-7">공유와 외부 앱</a></li>
+        <li><a href="#ko-8">이용 시 금지 행위</a></li>
+        <li><a href="#ko-9">지식재산권</a></li>
+        <li><a href="#ko-10">서비스 제공과 변경</a></li>
+        <li><a href="#ko-11">책임의 제한</a></li>
+        <li><a href="#ko-12">약관의 변경</a></li>
+        <li><a href="#ko-13">준거법</a></li>
+        <li><a href="#ko-14">문의</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="ko-1"><span class="no">제1조</span>서비스 내용</h2>
+    <p>NearEats는 주변 맛집을 찾고, 마음에 드는 맛집을 관리할 수 있도록 돕는 앱입니다. 앱은 다음 기능을 제공합니다.</p>
+    <ul>
+      <li><strong>Near Eats(근처 맛집):</strong> 현재 위치에서 설정한 검색 반경 안의 맛집을 찾아, 주소·전화번호·거리·평점·리뷰·사진을 목록과 지도로 보여줍니다. 검색 반경은 조정할 수 있습니다.</li>
+      <li><strong>Search Eats(맛집 검색):</strong> 입력한 도시나 지역의 맛집을 목록으로 보여줍니다.</li>
+      <li><strong>My Eats(나의 맛집):</strong> 마음에 드는 맛집을 기기 안의 개인 목록에 저장하고 관리할 수 있습니다.</li>
+      <li><strong>공유와 길찾기:</strong> 맛집 정보를 SNS나 메신저로 친구와 공유하고, 맛집에 전화하거나 내비게이션 앱으로 길찾기를 열 수 있습니다.</li>
+      <li><strong>설정:</strong> 앱의 배경색을 바꾸고, 20개 언어 중에서 화면 언어를 선택할 수 있습니다.</li>
+    </ul>
+    <p>앱은 회원가입이나 계정 없이 이용할 수 있습니다.</p>
+
+    <h2 id="ko-2"><span class="no">제2조</span>위치정보</h2>
+    <ul>
+      <li>Near Eats는 기기의 위치정보 접근 권한이 필요합니다. 앱은 위치정보를 이용하기 전에 권한을 요청하며, 사용자는 허용하거나 거부할 수 있고 나중에 기기 설정에서 바꿀 수 있습니다.</li>
+      <li>위치정보는 주변 맛집 검색, 지도 표시, 거리 계산에만 사용됩니다. 이를 위해 검색 요청과 함께 위치정보가 Google Maps Platform으로 전송됩니다.</li>
+      <li>위치정보 접근을 거부하면 Near Eats와 거리 정보는 이용할 수 없지만, Search Eats와 My Eats는 계속 이용할 수 있습니다.</li>
+    </ul>
+
+    <h2 id="ko-3"><span class="no">제3조</span>외부 제공 맛집 정보</h2>
+    <div class="notice">
+      <p><strong>앱에 표시되는 맛집 정보는 회사가 아닌 Google Maps Platform(Google Places)에서 제공됩니다.</strong> 여기에는 상호, 주소, 전화번호, 평점, 리뷰, 사진, 위치가 포함됩니다.</p>
+      <p>회사는 이 정보를 작성하거나 검증하지 않으며 정확성을 보증하지 않습니다. 영업시간, 메뉴, 가격, 폐업 여부 등은 최신이 아니거나 불완전하거나 부정확할 수 있습니다. 리뷰와 평점은 작성자 개인의 의견입니다. 방문 전에 중요한 내용은 맛집에 직접 확인해 주세요.</p>
+    </div>
+    <p>NearEats는 앱에 표시되는 어떤 맛집과도 제휴 관계가 없으며, 특정 맛집을 보증하거나 추천하지 않습니다. 방문, 주문, 결제는 사용자와 해당 맛집 사이의 일입니다. 지도와 장소 정보의 이용에는 <a href="https://maps.google.com/help/terms_maps/" target="_blank" rel="noopener">Google 지도/Google 어스 추가 서비스 약관</a>과 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a> 등 Google의 약관도 적용됩니다.</p>
+
+    <h2 id="ko-4"><span class="no">제4조</span>이용 자격</h2>
+    <p>앱을 이용하려면 거주 국가의 법률에 따라 유효한 계약을 맺을 수 있어야 합니다. 거주 국가 기준으로 미성년자인 경우, 부모 또는 법정대리인의 동의와 참여 아래에서만 앱을 이용할 수 있습니다.</p>
+
+    <h2 id="ko-5"><span class="no">제5조</span>앱사용토큰과 광고</h2>
+    <p>NearEats는 무료로 이용할 수 있으며, 유료 기능이나 인앱 결제가 없습니다. 앱은 광고로 운영되며 앱사용토큰을 사용합니다.</p>
+    <table>
+      <thead><tr><th>항목</th><th>내용</th></tr></thead>
+      <tbody>
+        <tr><td>무료 토큰</td><td>앱을 처음 설치하면 무료 앱사용토큰을 제공합니다.</td></tr>
+        <tr><td>토큰 사용</td><td>앱을 시작할 때마다 1토큰이 사용됩니다.</td></tr>
+        <tr><td>무료 충전</td><td>토큰이 모두 소진되었을 때 또는 설정 화면에서 언제든 보상형 광고를 시청하면 10토큰이 충전됩니다.</td></tr>
+        <tr><td>광고</td><td>앱에는 Google AdMob이 제공하는 배너 광고, 보상형 광고 등이 표시됩니다.</td></tr>
+      </tbody>
+    </table>
+    <ul>
+      <li><strong>토큰의 성격:</strong> 토큰은 구매할 수 없고, 현금 가치가 없으며, 양도하거나 교환할 수 없고, 앱 안에서만 사용할 수 있습니다.</li>
+      <li><strong>기기 저장:</strong> 토큰 잔액은 사용자 기기에 저장됩니다. 앱을 삭제하거나 기기를 초기화하면 지워질 수 있습니다.</li>
+      <li><strong>광고:</strong> 광고는 Google AdMob이 제공하며, Google의 정책에 따라 광고 표시와 성과 측정을 위해 기기의 광고 식별자 등의 정보를 이용할 수 있습니다. 기기 설정에서 광고 맞춤설정을 제한할 수 있습니다. 회사는 광고의 내용이나 광고주의 상품·서비스에 대해 책임지지 않습니다.</li>
+      <li><strong>변경:</strong> 회사는 무료 토큰 수량, 토큰 사용 방식, 보상형 광고로 받는 토큰 수를 변경할 수 있으며, 중요한 변경은 앱이나 앱 마켓을 통해 알립니다.</li>
+    </ul>
+
+    <h2 id="ko-6"><span class="no">제6조</span>데이터와 개인정보</h2>
+    <ul>
+      <li>My Eats에 저장한 맛집, 언어와 배경색 설정, 토큰 잔액은 사용자 계정이나 회사 서버가 아닌 사용자 본인의 기기에 저장됩니다.</li>
+      <li>검색 결과를 제공하기 위해 사용자의 위치(Near Eats) 또는 입력한 지역(Search Eats)이 Google Maps Platform으로 전송됩니다.</li>
+      <li>Google AdMob은 제5조에 설명한 대로 광고 표시를 위해 기기 정보와 이용 정보를 수집할 수 있습니다.</li>
+      <li>My Eats의 맛집은 언제든 삭제할 수 있으며, 앱을 삭제하면 기기에 저장된 데이터도 삭제됩니다.</li>
+    </ul>
+    <p>자세한 내용은 <a href="[PRIVACY_POLICY_URL]">개인정보처리방침</a>을 확인해 주세요.</p>
+
+    <h2 id="ko-7"><span class="no">제7조</span>공유와 외부 앱</h2>
+    <ul>
+      <li>맛집을 공유하면 앱은 맛집 정보(상호, 주소, 평점, 화면 캡처 등)를 사용자가 선택한 앱이나 서비스로 전달합니다. 전달된 정보는 해당 앱이나 서비스의 약관과 개인정보처리방침에 따라 처리됩니다.</li>
+      <li>무엇을 누구와 공유할지는 사용자 본인의 책임입니다.</li>
+      <li>맛집에 전화하거나 길찾기를 열면 기기의 전화 앱이나 외부 내비게이션 앱이 실행됩니다. 해당 앱과 그 요금, 정확성은 회사가 관리하지 않습니다.</li>
+    </ul>
+
+    <h2 id="ko-8"><span class="no">제8조</span>이용 시 금지 행위</h2>
+    <p>사용자는 다음 행위를 해서는 안 됩니다.</p>
+    <ul>
+      <li>앱의 맛집 정보를 대량으로 복제·수집·추출하거나, 이를 이용해 다른 서비스나 데이터베이스를 만드는 행위</li>
+      <li>법률이 허용하는 경우를 제외하고 앱, 광고, 토큰 시스템을 역설계·디컴파일·변조하는 행위</li>
+      <li>자동화된 수단으로 앱에 접근하거나, 광고 시청을 조작하거나, 앱이 이용하는 서비스에 과부하를 주는 행위</li>
+      <li>공유를 포함해 앱을 이용해 법률을 위반하거나 타인의 권리를 침해하는 행위</li>
+    </ul>
+    <p>회사는 위 규칙을 위반한 경우 서비스 이용을 제한할 수 있습니다.</p>
+
+    <h2 id="ko-9"><span class="no">제9조</span>지식재산권</h2>
+    <p>앱의 디자인, 문구, 그래픽, 로고, 소프트웨어를 포함한 모든 권리는 TWINSU Tech 또는 그 라이선스 제공자에게 있으며 법률로 보호됩니다. 맛집 정보, 지도, 사진, 리뷰에 대한 권리는 Google, 작성자 또는 기타 권리자에게 있습니다. 사용자는 개인적·비상업적 목적으로 앱을 이용할 수 있습니다.</p>
+
+    <h2 id="ko-10"><span class="no">제10조</span>서비스 제공과 변경</h2>
+    <ul>
+      <li>회사는 앱을 안정적으로 제공하기 위해 노력하지만, 점검·업데이트, Google Maps Platform 등 외부 서비스의 장애나 이용 한도, 네트워크나 GPS 신호 불량처럼 회사가 통제할 수 없는 사유로 서비스가 중단될 수 있습니다.</li>
+      <li>회사는 기능을 개선·변경하거나 중단할 수 있습니다. 앱 제공을 완전히 종료하는 경우 앱이나 앱 마켓을 통해 합리적인 기간 전에 알립니다.</li>
+    </ul>
+
+    <h2 id="ko-11"><span class="no">제11조</span>책임의 제한</h2>
+    <p>법률이 허용하는 범위에서 앱은 무료로 "있는 그대로" 제공됩니다. 회사는 앱의 맛집 정보를 신뢰하여 발생한 손해나 불편, 사용자와 맛집 사이의 거래, 외부 앱·서비스·광고, 사용자 기기에 저장된 데이터의 손실에 대해 책임지지 않습니다. 단, 회사의 고의 또는 중대한 과실로 인한 손해에 대한 책임, 그리고 관련 법률상 배제할 수 없는 책임은 본 약관으로 배제되지 않습니다.</p>
+
+    <h2 id="ko-12"><span class="no">제12조</span>약관의 변경</h2>
+    <p>회사는 본 약관을 변경할 수 있습니다. 변경 시 새 시행일과 함께 이 페이지에 게시하며, 중요한 변경은 앱이나 앱 마켓을 통해 알립니다. 변경된 약관의 시행 이후에도 앱을 계속 이용하면 변경된 약관에 동의한 것으로 봅니다.</p>
+
+    <h2 id="ko-13"><span class="no">제13조</span>준거법</h2>
+    <p>본 약관은 대한민국 법률에 따릅니다. 다만 사용자가 거주하는 국가의 법률에 따른 강행적인 소비자 보호 권리는 그대로 유지됩니다.</p>
+
+    <h2 id="ko-14"><span class="no">제14조</span>문의</h2>
+    <p>TWINSU Tech<br>이메일: <a href="mailto:[CONTACT_EMAIL]">[CONTACT_EMAIL]</a></p>
+    <a class="contact" href="mailto:[CONTACT_EMAIL]?subject=NearEats%20%EB%AC%B8%EC%9D%98">NearEats 문의하기</a>
+  </main>
+
+  <footer>© 2026 TWINSU Tech. All rights reserved.</footer>
+</div>
+
+<script>
+  function setLang(l) {
+    var isKo = l === 'ko';
+    document.getElementById('doc-en').hidden = isKo;
+    document.getElementById('doc-ko').hidden = !isKo;
+    document.getElementById('btn-en').setAttribute('aria-pressed', String(!isKo));
+    document.getElementById('btn-ko').setAttribute('aria-pressed', String(isKo));
+    document.documentElement.lang = l;
+    document.title = isKo ? 'NearEats – 서비스 이용약관' : 'NearEats – Terms of Service';
+    document.querySelectorAll('[data-en]').forEach(function (el) {
+      el.textContent = el.getAttribute(isKo ? 'data-ko' : 'data-en');
+    });
+  }
+  (function () {
+    var h = (location.hash || '').toLowerCase();
+    if (h === '#ko' || h.indexOf('#ko-') === 0) setLang('ko');
+  })();
+</script>
+</body>
+</html>
