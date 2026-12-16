@@ -98,6 +98,9 @@
         .bg-meme.fallback { background: linear-gradient(135deg, #8e24aa, #ba68c8); }
         .bg-sire.fallback { background: linear-gradient(135deg, #1a73e8, #4285f4); }
         .bg-calvi.fallback { background: linear-gradient(135deg, #4caf50, #81c784); }
+        .bg-proof.fallback { background: linear-gradient(135deg, #00796b, #26a69a); }
+        .bg-snore.fallback { background: linear-gradient(135deg, #283593, #5c6bc0); }
+        .bg-trip.fallback { background: linear-gradient(135deg, #1b2c4b, #2e4a6f); }
 
         .app-info h3 { margin: 0; font-size: 1.25rem; font-weight: 700; color: var(--text-main); }
         .app-info p { margin: 4px 0 0; font-size: 0.9rem; color: var(--text-sub); }
@@ -115,6 +118,31 @@
             50% { transform: scale(1.05); }
             100% { transform: scale(1); }
         }
+
+        /* 📍 Coming Soon 섹션 */
+        .section-sub {
+            margin: 10px 0 0; font-size: 0.95rem; color: var(--text-sub);
+        }
+        .app-card.static-card { cursor: default; }
+        .app-card.static-card:hover { transform: translateY(-6px); border-color: #e8eaed; box-shadow: 0 10px 20px rgba(0,0,0,0.06); }
+
+        .meta-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 8px; }
+
+        .badge-soon {
+            display: inline-flex; align-items: center; font-size: 0.72rem; font-weight: 700;
+            color: var(--success); background-color: #e6f4ea;
+            padding: 3px 9px; border-radius: 999px; white-space: nowrap;
+        }
+        .badge-ios {
+            display: inline-flex; align-items: center; font-size: 0.7rem; font-weight: 700;
+            color: #3c4043; background-color: #f1f3f4;
+            padding: 3px 9px; border-radius: 999px; white-space: nowrap;
+        }
+        .policy-link {
+            font-size: 0.78rem; color: var(--text-sub); text-decoration: underline;
+            text-underline-offset: 2px;
+        }
+        .policy-link:hover { color: var(--primary); }
 
         /* 하단 Support 섹션 */
         .support-container { padding: 40px 24px 60px; background-color: var(--bg-gray); }
@@ -206,6 +234,58 @@
 
 <div class="container">
     <div class="section-header">
+        <h2 class="section-title">Coming Soon to Google Play</h2>
+        <p class="section-sub">Now in review at Google Play · 100% offline apps — no account, no cloud upload, everything stays on your device.</p>
+    </div>
+
+    <div class="app-grid">
+        <div class="app-card static-card">
+            <div class="icon-box" id="box-proof">
+                <img src="./images/proofsnap.png" alt="ProofSnap" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'; document.getElementById('box-proof').classList.add('bg-proof', 'fallback');">
+                <i class="material-icons-round">photo_camera</i>
+            </div>
+            <div class="app-info">
+                <h3>ProofSnap<span class="badge-new">NEW</span></h3>
+                <p>Field Photo Watermark &amp; PDF Report</p>
+                <div class="meta-row">
+                    <span class="badge-soon">Coming Soon on Google Play</span>
+                    <a class="policy-link" href="https://proofsnap-app.pages.dev/privacy" target="_blank" rel="noopener">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+        <div class="app-card static-card">
+            <div class="icon-box" id="box-snore">
+                <img src="./images/snorevault.png" alt="SnoreVault" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'; document.getElementById('box-snore').classList.add('bg-snore', 'fallback');">
+                <i class="material-icons-round">bedtime</i>
+            </div>
+            <div class="app-info">
+                <h3>SnoreVault<span class="badge-new">NEW</span></h3>
+                <p>Offline Snore &amp; Sleep Report</p>
+                <div class="meta-row">
+                    <span class="badge-soon">Coming Soon on Google Play</span>
+                    <a class="policy-link" href="https://snorevault-app.pages.dev/privacy" target="_blank" rel="noopener">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+        <div class="app-card static-card">
+            <div class="icon-box" id="box-trip">
+                <img src="./images/tripledger.png" alt="TripLedger" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'; document.getElementById('box-trip').classList.add('bg-trip', 'fallback');">
+                <i class="material-icons-round">route</i>
+            </div>
+            <div class="app-info">
+                <h3>TripLedger<span class="badge-new">NEW</span></h3>
+                <p>Offline GPS Mileage Logbook</p>
+                <div class="meta-row">
+                    <span class="badge-soon">Coming Soon on Google Play</span>
+                    <a class="policy-link" href="https://tripledger-app.pages.dev/privacy" target="_blank" rel="noopener">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+    <div class="section-header">
         <h2 class="section-title">Our Solutions</h2>
     </div>
     
@@ -270,6 +350,9 @@
             <div class="app-info">
                 <h3>Calvi<span class="badge-new">NEW</span></h3>
                 <p>My AI Diet & Calories</p>
+                <div class="meta-row">
+                    <span class="badge-ios">iOS Coming Soon</span>
+                </div>
             </div>
         </a>
     </div>
